@@ -1,0 +1,951 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AI Gesture-Controlled Robotic Hand by VJaYa Robotics. An advanced Raspberry Pi 5 robotics project using MediaPipe, OpenCV, camera-based hand tracking and PCA9685 servo control.">
+
+    <title>AI Gesture-Controlled Robotic Hand | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI AI ROBOTICS PROJECT</span>
+
+        <h1>AI Gesture-Controlled Robotic Hand</h1>
+
+        <p>
+            Build an intelligent robotic hand using Raspberry Pi 5,
+            MediaPipe, OpenCV, a camera and servo motors.
+            Detect human hand movements through a camera and
+            reproduce the same finger movements using a
+            five-finger robotic hand.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The AI Gesture-Controlled Robotic Hand uses a
+            Raspberry Pi 5 as its main processing unit.
+            A camera captures the user's hand movements
+            and sends the video frames to the computer
+            vision system.
+        </p>
+
+        <p>
+            MediaPipe detects 21 hand landmarks and tracks
+            the positions of individual fingers.
+            OpenCV processes the camera frames, while the
+            gesture recognition module identifies whether
+            each finger is open or closed.
+        </p>
+
+        <p>
+            The Raspberry Pi converts the detected finger
+            positions into servo motor angles.
+            A PCA9685 16-channel PWM servo driver controls
+            five servo motors connected to the robotic hand.
+        </p>
+
+        <p>
+            The example software supports open palm, fist,
+            thumbs up, victory, pointing and individual
+            finger movements.
+            The robotic hand imitates the detected finger
+            positions in real time.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_gesture_controlled_robotic_hand/line1.png"
+             alt="ai_gesture_controlled_robotic_hand Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_gesture_controlled_robotic_hand/line2.png"
+             alt="ai_gesture_controlled_robotic_hand Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_gesture_controlled_robotic_hand/line3.png"
+             alt="ai_gesture_controlled_robotic_hand Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_gesture_controlled_robotic_hand/line4.png"
+             alt="ai_gesture_controlled_robotic_hand Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>AI Hand Detection</h3>
+                <p>
+                    Detect human hands using MediaPipe
+                    and computer vision.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>21 Hand Landmarks</h3>
+                <p>
+                    Track 21 hand landmarks to identify
+                    finger positions and movements.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Open Palm Recognition</h3>
+                <p>
+                    Recognize an open palm and extend
+                    all five robotic fingers.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Fist Recognition</h3>
+                <p>
+                    Detect a closed fist and move
+                    all robotic fingers into the closed position.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Individual Finger Control</h3>
+                <p>
+                    Detect individual finger positions
+                    and control each servo motor independently.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Real-Time Movement</h3>
+                <p>
+                    Reproduce detected hand movements
+                    using five servo motors.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5</li>
+            <li>Raspberry Pi Camera Module 3 or USB camera</li>
+            <li>PCA9685 16-channel PWM servo driver</li>
+            <li>5 SG90 or MG90S servo motors</li>
+            <li>Five-finger 3D-printed robotic hand frame</li>
+            <li>External regulated 5V servo power supply</li>
+            <li>MicroSD card</li>
+            <li>Jumper wires</li>
+            <li>USB-C Raspberry Pi power supply</li>
+        </ul>
+
+        <div class="project-note">
+            Use an external regulated 5V supply for the
+            servo motors. Do not power all five servos
+            directly from the Raspberry Pi.
+            Connect the Raspberry Pi ground and external
+            servo supply ground together.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi OS 64-bit</li>
+            <li>Python 3.11</li>
+            <li>OpenCV</li>
+            <li>MediaPipe</li>
+            <li>NumPy</li>
+            <li>Adafruit Blinka</li>
+            <li>Adafruit CircuitPython PCA9685</li>
+            <li>Adafruit CircuitPython Motor</li>
+            <li>Picamera2 for Raspberry Pi Camera Module 3</li>
+            <li>Python Dotenv</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for camera handling, hand tracking,
+            gesture recognition, servo control, PCA9685
+            hardware communication and angle calibration.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5, camera,
+                PCA9685 servo driver and robotic hand.
+            </li>
+
+            <li>
+                Initialize the camera using Picamera2
+                or a USB camera.
+            </li>
+
+            <li>
+                Capture live video frames of the user's hand.
+            </li>
+
+            <li>
+                OpenCV processes the camera frames
+                and prepares them for hand detection.
+            </li>
+
+            <li>
+                MediaPipe detects the hand and identifies
+                its 21 landmarks.
+            </li>
+
+            <li>
+                The gesture recognition module determines
+                whether individual fingers are open or closed.
+            </li>
+
+            <li>
+                The hand mapping module converts the
+                detected finger positions into servo angles.
+            </li>
+
+            <li>
+                The Raspberry Pi sends the required
+                movement commands to the PCA9685 driver.
+            </li>
+
+            <li>
+                The PCA9685 generates PWM signals
+                to control the five servo motors.
+            </li>
+
+            <li>
+                The robotic hand reproduces the detected
+                human hand movements.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi 5 Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>PCA9685</td>
+                        <td>VCC</td>
+                        <td>3.3V (Pin 1)</td>
+                    </tr>
+
+                    <tr>
+                        <td>PCA9685</td>
+                        <td>GND</td>
+                        <td>GND (Pin 6)</td>
+                    </tr>
+
+                    <tr>
+                        <td>PCA9685</td>
+                        <td>SDA</td>
+                        <td>GPIO 2 / SDA (Pin 3)</td>
+                    </tr>
+
+                    <tr>
+                        <td>PCA9685</td>
+                        <td>SCL</td>
+                        <td>GPIO 3 / SCL (Pin 5)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Camera Module 3</td>
+                        <td>Camera Interface</td>
+                        <td>Raspberry Pi Camera Connector</td>
+                    </tr>
+
+                    <tr>
+                        <td>USB Camera</td>
+                        <td>USB</td>
+                        <td>Raspberry Pi USB Port</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Power Supply</td>
+                        <td>Positive</td>
+                        <td>PCA9685 V+</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Power Supply</td>
+                        <td>Negative</td>
+                        <td>PCA9685 GND / Common Ground</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            PCA9685 VCC supplies the driver logic.
+            PCA9685 V+ supplies the servo motors.
+            Keep these power connections separate.
+            Verify the external supply can provide the
+            combined current required by all five servos.
+        </div>
+
+    </section>
+
+    <!-- SERVO CONNECTIONS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SERVO MOTOR CONTROL</p>
+            <h2>Robotic Hand Servo Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Robotic Finger</th>
+                        <th>PCA9685 Channel</th>
+                        <th>Control Function</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Thumb</td>
+                        <td>CH0</td>
+                        <td>Thumb movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Index Finger</td>
+                        <td>CH1</td>
+                        <td>Index finger movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Middle Finger</td>
+                        <td>CH2</td>
+                        <td>Middle finger movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Ring Finger</td>
+                        <td>CH3</td>
+                        <td>Ring finger movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pinky Finger</td>
+                        <td>CH4</td>
+                        <td>Little finger movement</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            Each servo has three connections:
+            signal, power and ground.
+            Connect each servo signal wire to its
+            assigned PCA9685 channel.
+            Adjust the open and closed angles in config.py
+            according to the mechanical design of the hand.
+        </div>
+
+    </section>
+
+    <!-- GESTURE RECOGNITION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AI GESTURE RECOGNITION</p>
+            <h2>Supported Hand Gestures</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Hand Gesture</th>
+                        <th>Detected Finger Positions</th>
+                        <th>Robotic Hand Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Open Palm</td>
+                        <td>All five fingers extended</td>
+                        <td>Open all fingers</td>
+                    </tr>
+
+                    <tr>
+                        <td>Fist</td>
+                        <td>All five fingers closed</td>
+                        <td>Close all fingers</td>
+                    </tr>
+
+                    <tr>
+                        <td>Thumbs Up</td>
+                        <td>Thumb extended</td>
+                        <td>Open thumb</td>
+                    </tr>
+
+                    <tr>
+                        <td>Victory</td>
+                        <td>Index and middle extended</td>
+                        <td>Open index and middle fingers</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pointing</td>
+                        <td>Index finger extended</td>
+                        <td>Open index finger</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pinky</td>
+                        <td>Little finger extended</td>
+                        <td>Open pinky finger</td>
+                    </tr>
+
+                    <tr>
+                        <td>Custom Gesture</td>
+                        <td>Individual finger combinations</td>
+                        <td>Follow individual finger positions</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The gesture recognition system analyzes
+            the detected landmarks to identify the
+            positions of individual fingers.
+            The robotic hand follows the resulting
+            finger states rather than relying only
+            on fixed gesture names.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application, camera processing
+                    and robotic hand coordination.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Camera settings, servo channels,
+                    angle limits and project configuration.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>camera_handler.py</h3>
+                <p>
+                    Camera initialization, video capture
+                    and camera resource management.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>hand_tracking.py</h3>
+                <p>
+                    MediaPipe hand detection and
+                    21-landmark tracking.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>gesture_recognition.py</h3>
+                <p>
+                    Identifies gestures and determines
+                    individual finger positions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>servo_controller.py</h3>
+                <p>
+                    Controls robotic finger movements
+                    through the PCA9685 driver.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>hand_mapping.py</h3>
+                <p>
+                    Converts detected finger states
+                    into servo motor angles.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>pca9685_driver.py</h3>
+                <p>
+                    Initializes the PCA9685 and
+                    communicates with five servo channels.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>angle_calibration.py</h3>
+                <p>
+                    Calibrates servo angles and
+                    prevents commands outside configured limits.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>requirements.txt</h3>
+                <p>
+                    Python dependencies and required
+                    computer vision libraries.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>README.md</h3>
+                <p>
+                    Project installation instructions,
+                    hardware connections and documentation.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>.env.example</h3>
+                <p>
+                    Example environment configuration
+                    for camera and hardware settings.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original AI Gesture-Controlled
+                Robotic Hand Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Python Dependencies</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/README.md"
+               download>
+                <span>📄</span>
+                <h3>Project Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Configuration</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/camera/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Module Initialization</h3>
+                <p>camera/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/camera/camera_handler.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Handler</h3>
+                <p>camera_handler.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/vision/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Vision Module Initialization</h3>
+                <p>vision/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/vision/hand_tracking.py"
+               download>
+                <span>📄</span>
+                <h3>Hand Tracking</h3>
+                <p>hand_tracking.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/vision/gesture_recognition.py"
+               download>
+                <span>📄</span>
+                <h3>Gesture Recognition</h3>
+                <p>gesture_recognition.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/control/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Control Module Initialization</h3>
+                <p>control/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/control/servo_controller.py"
+               download>
+                <span>📄</span>
+                <h3>Servo Controller</h3>
+                <p>servo_controller.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/control/hand_mapping.py"
+               download>
+                <span>📄</span>
+                <h3>Hand Mapping</h3>
+                <p>hand_mapping.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/hardware/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Hardware Module Initialization</h3>
+                <p>hardware/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/hardware/pca9685_driver.py"
+               download>
+                <span>📄</span>
+                <h3>PCA9685 Driver</h3>
+                <p>pca9685_driver.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/utils/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Utility Module Initialization</h3>
+                <p>utils/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_gesture_controlled_robotic_hand/utils/angle_calibration.py"
+               download>
+                <span>📄</span>
+                <h3>Angle Calibration</h3>
+                <p>angle_calibration.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Create the same folder structure inside
+            source/ai_gesture_controlled_robotic_hand/
+            and place each corresponding Python file
+            in its correct folder.
+            These download links must match the actual
+            file paths in your GitHub repository.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robotic Hand Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>AI Gesture-Controlled Robotic Hand Demonstration</p>
+            <span>
+                Add your actual robotic hand photograph
+                or hand gesture recognition demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Enable the I2C interface on Raspberry Pi 5
+                before initializing the PCA9685 driver.
+            </li>
+
+            <li>
+                Verify that the PCA9685 is detected
+                at the configured I2C address.
+            </li>
+
+            <li>
+                Use a separate regulated 5V power supply
+                for the servo motors.
+            </li>
+
+            <li>
+                Connect Raspberry Pi ground and
+                servo power supply ground together.
+            </li>
+
+            <li>
+                Calibrate each servo motor before
+                attaching it to the robotic hand mechanism.
+            </li>
+
+            <li>
+                Adjust the open and closed servo angles
+                according to the mechanical design.
+            </li>
+
+            <li>
+                Ensure the camera can clearly see
+                the user's fingers during gesture recognition.
+            </li>
+
+            <li>
+                Verify MediaPipe compatibility with
+                the installed Raspberry Pi OS architecture
+                and Python version.
+            </li>
+
+            <li>
+                Keep fingers away from moving mechanical
+                linkages during testing.
+            </li>
+
+            <li>
+                Disconnect the power supply before
+                changing hardware connections.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
