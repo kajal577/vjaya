@@ -1,0 +1,978 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AI Autonomous Security Patrol Robot by VJaYa Robotics. A Raspberry Pi 5 and ROS 2 powered autonomous security robot using Camera, LiDAR, AI human detection and autonomous navigation.">
+
+    <title>AI Autonomous Security Patrol Robot | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI AI ROBOTICS PROJECT</span>
+
+        <h1>AI Autonomous Security Patrol Robot</h1>
+
+        <p>
+            Build an intelligent autonomous security patrol robot
+            using Raspberry Pi 5, ROS 2 Jazzy, Camera and LiDAR.
+            The robot follows predefined patrol routes, monitors
+            its surroundings, detects human movement, identifies
+            activity inside configured restricted zones and
+            records security events.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The AI Autonomous Security Patrol Robot uses a
+            Raspberry Pi 5 as its main computing platform.
+            ROS 2 Jazzy manages communication between the robot,
+            navigation system and sensors.
+        </p>
+
+        <p>
+            A camera monitors the surrounding environment and
+            an OpenCV-based human detection system identifies
+            people in the camera feed. The LiDAR sensor measures
+            distances and provides environmental information
+            for obstacle detection and autonomous navigation.
+        </p>
+
+        <p>
+            The robot uses predefined waypoints to patrol a
+            mapped environment. ROS 2 Nav2 handles navigation
+            between patrol locations, while the security module
+            records detected people, captures evidence images
+            and generates alerts when a detected person is
+            localized inside a configured restricted zone.
+        </p>
+
+        <p>
+            A browser-based monitoring dashboard displays
+            camera connection status, LiDAR readings, human
+            detection information and recorded security events.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_autonomous_security_patrol_robot/line1.png"
+             alt="AI Autonomous Security Patrol Robot Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_autonomous_security_patrol_robot/line2.png"
+             alt="AI Autonomous Security Patrol Robot Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_autonomous_security_patrol_robot/line3.png"
+             alt="AI Autonomous Security Patrol Robot Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_autonomous_security_patrol_robot/line4.png"
+             alt="AI Autonomous Security Patrol Robot Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Autonomous Patrol</h3>
+                <p>
+                    Follow predefined patrol routes using
+                    ROS 2 navigation and configured waypoints.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>AI Human Detection</h3>
+                <p>
+                    Detect people in the camera feed using
+                    OpenCV-based pedestrian detection.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>LiDAR Obstacle Detection</h3>
+                <p>
+                    Monitor surrounding distances using LiDAR
+                    and stop when an obstacle enters the
+                    configured safety distance.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Restricted Zone Monitoring</h3>
+                <p>
+                    Identify detected people inside configured
+                    restricted areas using camera-to-map
+                    localization.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Security Image Capture</h3>
+                <p>
+                    Capture and save camera images associated
+                    with detected security events.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Security Alerts</h3>
+                <p>
+                    Generate alerts when human detections
+                    meet configured security conditions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Real-Time Monitoring</h3>
+                <p>
+                    View robot status, sensor readings and
+                    security events through a browser dashboard.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Patrol History</h3>
+                <p>
+                    Maintain records of patrol activity
+                    and detected security events.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5 (4GB or 8GB RAM recommended)</li>
+            <li>Raspberry Pi Camera Module 3 or compatible USB camera</li>
+            <li>ROS 2 compatible 2D LiDAR sensor</li>
+            <li>Differential-drive robot chassis</li>
+            <li>2 DC geared motors</li>
+            <li>Motor driver compatible with the selected motors</li>
+            <li>Motor encoder sensors for wheel odometry</li>
+            <li>Motor battery pack</li>
+            <li>5V power supply for Raspberry Pi 5</li>
+            <li>DC-DC voltage regulator</li>
+            <li>Ultrasonic sensors (optional additional obstacle detection)</li>
+            <li>Emergency stop switch</li>
+            <li>Jumper wires and mounting hardware</li>
+        </ul>
+
+        <div class="project-note">
+            Use a separate, properly rated motor power supply
+            and a regulated 5V supply for Raspberry Pi 5.
+            Connect the required signal grounds together.
+            Verify motor driver current ratings, battery
+            protection and emergency stop operation before testing.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Ubuntu 24.04 LTS</li>
+            <li>Python 3.12</li>
+            <li>ROS 2 Jazzy</li>
+            <li>ROS 2 Navigation2 (Nav2)</li>
+            <li>SLAM Toolbox</li>
+            <li>ROS 2 LiDAR driver</li>
+            <li>OpenCV</li>
+            <li>NumPy</li>
+            <li>Python Dotenv</li>
+            <li>ROS 2 geometry_msgs</li>
+            <li>ROS 2 sensor_msgs</li>
+            <li>ROS 2 nav_msgs</li>
+            <li>ROS 2 nav2_msgs</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for navigation, perception, security,
+            ROS 2 communication and dashboard monitoring.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5, camera, LiDAR sensor
+                and robot motor control system.
+            </li>
+
+            <li>
+                Start the ROS 2 Jazzy environment and initialize
+                the robot's hardware drivers.
+            </li>
+
+            <li>
+                Start the LiDAR driver and publish laser scan
+                information through the ROS 2 /scan topic.
+            </li>
+
+            <li>
+                Start SLAM Toolbox or load an existing map
+                and configure robot localization.
+            </li>
+
+            <li>
+                Launch ROS 2 Nav2 for autonomous navigation
+                between predefined waypoints.
+            </li>
+
+            <li>
+                The camera captures images of the surrounding
+                environment.
+            </li>
+
+            <li>
+                The OpenCV human detection module processes
+                the camera frames and detects people.
+            </li>
+
+            <li>
+                The LiDAR monitoring module checks obstacle
+                distances and provides sensor data to the
+                obstacle avoidance system.
+            </li>
+
+            <li>
+                The patrol manager sends navigation goals
+                to Nav2 to move between patrol locations.
+            </li>
+
+            <li>
+                When a person is detected, the security module
+                records the event and captures an evidence image.
+            </li>
+
+            <li>
+                If localization establishes that the detected
+                person is inside a configured restricted zone,
+                the system generates an intrusion alert.
+            </li>
+
+            <li>
+                The monitoring dashboard displays robot status,
+                sensor information and recorded security events.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- HARDWARE CONNECTIONS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi 5 Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin / Interface</th>
+                        <th>Raspberry Pi 5 Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Camera Module 3</td>
+                        <td>Camera Interface</td>
+                        <td>CSI Camera Connector</td>
+                    </tr>
+
+                    <tr>
+                        <td>USB Camera</td>
+                        <td>USB</td>
+                        <td>USB 3.0 / USB 2.0 Port</td>
+                    </tr>
+
+                    <tr>
+                        <td>2D LiDAR</td>
+                        <td>USB / UART</td>
+                        <td>Compatible USB / UART Interface</td>
+                    </tr>
+
+                    <tr>
+                        <td>Motor Driver</td>
+                        <td>Motor Control Inputs</td>
+                        <td>GPIO Interface / Motor Controller</td>
+                    </tr>
+
+                    <tr>
+                        <td>Motor Driver</td>
+                        <td>Motor Outputs</td>
+                        <td>Left and Right DC Motors</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wheel Encoders</td>
+                        <td>Encoder Outputs</td>
+                        <td>Compatible GPIO / Encoder Interface</td>
+                    </tr>
+
+                    <tr>
+                        <td>Emergency Stop</td>
+                        <td>Safety Circuit</td>
+                        <td>Motor Power Enable / Safety Controller</td>
+                    </tr>
+
+                    <tr>
+                        <td>Power Supply</td>
+                        <td>5V Power Input</td>
+                        <td>Raspberry Pi 5 Power Input</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The connection table describes the system interfaces,
+            not a universal pin-to-pin wiring diagram. Actual GPIO,
+            UART, USB and motor controller connections depend on
+            the selected hardware. Never connect motors directly
+            to Raspberry Pi GPIO pins.
+        </div>
+
+    </section>
+
+    <!-- ROS 2 TOPICS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">ROS 2 COMMUNICATION</p>
+            <h2>ROS 2 Topics and Actions</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Topic / Action</th>
+                        <th>Message Type</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>/scan</td>
+                        <td>sensor_msgs/LaserScan</td>
+                        <td>LiDAR distance measurements</td>
+                    </tr>
+
+                    <tr>
+                        <td>/odom</td>
+                        <td>nav_msgs/Odometry</td>
+                        <td>Robot position and movement estimates</td>
+                    </tr>
+
+                    <tr>
+                        <td>/cmd_vel</td>
+                        <td>geometry_msgs/Twist</td>
+                        <td>Robot velocity commands</td>
+                    </tr>
+
+                    <tr>
+                        <td>/navigate_to_pose</td>
+                        <td>nav2_msgs/NavigateToPose</td>
+                        <td>Autonomous waypoint navigation action</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            ROS 2 topics and actions allow different robot
+            modules to exchange sensor information, movement
+            commands and navigation goals.
+        </p>
+
+    </section>
+
+    <!-- SECURITY DETECTION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AI SECURITY MONITORING</p>
+            <h2>Human Detection and Security Events</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Detection / Event</th>
+                        <th>System Response</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Human Detection</td>
+                        <td>Record human detection event</td>
+                    </tr>
+
+                    <tr>
+                        <td>Restricted Zone Entry</td>
+                        <td>Generate intrusion alert after localization</td>
+                    </tr>
+
+                    <tr>
+                        <td>Obstacle Detection</td>
+                        <td>Stop robot movement when safety threshold is reached</td>
+                    </tr>
+
+                    <tr>
+                        <td>Camera Disconnection</td>
+                        <td>Report camera unavailable</td>
+                    </tr>
+
+                    <tr>
+                        <td>LiDAR Data Loss</td>
+                        <td>Stop autonomous movement until sensor data is restored</td>
+                    </tr>
+
+                    <tr>
+                        <td>Navigation Failure</td>
+                        <td>Record navigation failure and stop the current goal</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            Human detection identifies people in the camera
+            feed. It does not identify a person's identity.
+            Restricted-zone alerts require reliable localization
+            and configured map coordinates.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application, system initialization
+                    and security patrol execution.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Camera settings, LiDAR thresholds,
+                    patrol waypoints and application configuration.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>navigation/</h3>
+                <p>
+                    Patrol management, route planning
+                    and obstacle avoidance.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>perception/</h3>
+                <p>
+                    Camera processing, OpenCV human detection
+                    and LiDAR monitoring.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>security/</h3>
+                <p>
+                    Restricted-zone monitoring, alert generation
+                    and security event logging.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>ros2/</h3>
+                <p>
+                    ROS 2 robot control, navigation integration
+                    and sensor communication.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>dashboard/</h3>
+                <p>
+                    Browser-based robot monitoring and
+                    security event visualization.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>storage/</h3>
+                <p>
+                    Captured images, security events
+                    and patrol history.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original AI Autonomous Security
+                Patrol Robot Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Python Dependencies</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/README.md"
+               download>
+                <span>📄</span>
+                <h3>Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Configuration</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/navigation/patrol_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Patrol Manager</h3>
+                <p>navigation/patrol_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/navigation/route_planner.py"
+               download>
+                <span>📄</span>
+                <h3>Route Planner</h3>
+                <p>navigation/route_planner.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/navigation/obstacle_avoidance.py"
+               download>
+                <span>📄</span>
+                <h3>Obstacle Avoidance</h3>
+                <p>navigation/obstacle_avoidance.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/perception/camera.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Module</h3>
+                <p>perception/camera.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/perception/human_detection.py"
+               download>
+                <span>📄</span>
+                <h3>AI Human Detection</h3>
+                <p>perception/human_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/perception/lidar.py"
+               download>
+                <span>📄</span>
+                <h3>LiDAR Module</h3>
+                <p>perception/lidar.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/security/intrusion_detection.py"
+               download>
+                <span>📄</span>
+                <h3>Intrusion Detection</h3>
+                <p>security/intrusion_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/security/alert_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Alert Manager</h3>
+                <p>security/alert_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/security/event_logger.py"
+               download>
+                <span>📄</span>
+                <h3>Security Event Logger</h3>
+                <p>security/event_logger.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/ros2/robot_controller.py"
+               download>
+                <span>📄</span>
+                <h3>ROS 2 Robot Controller</h3>
+                <p>ros2/robot_controller.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/ros2/sensor_bridge.py"
+               download>
+                <span>📄</span>
+                <h3>ROS 2 Sensor Bridge</h3>
+                <p>ros2/sensor_bridge.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/dashboard/monitoring.py"
+               download>
+                <span>📄</span>
+                <h3>Monitoring Dashboard</h3>
+                <p>dashboard/monitoring.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/navigation/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Navigation Package</h3>
+                <p>navigation/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/perception/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Perception Package</h3>
+                <p>perception/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/security/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Security Package</h3>
+                <p>security/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/ros2/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>ROS 2 Package</h3>
+                <p>ros2/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_autonomous_security_patrol_robot/dashboard/__init__.py"
+               download>
+                <span>📄</span>
+                <h3>Dashboard Package</h3>
+                <p>dashboard/__init__.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            The storage folders are generated automatically
+            when the application starts. The Python files and
+            package initialization files must be uploaded to
+            their corresponding directories in the source folder.
+            The .env file should be configured locally and
+            should not be uploaded with private settings.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robot Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>AI Autonomous Security Patrol Robot Demonstration</p>
+            <span>
+                Add your actual Raspberry Pi 5 security patrol
+                robot photograph or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Install and configure ROS 2 Jazzy on Ubuntu 24.04
+                before running the application.
+            </li>
+
+            <li>
+                Configure the correct camera device and verify
+                that the camera feed is working.
+            </li>
+
+            <li>
+                Install the correct ROS 2 LiDAR driver and
+                verify that the /scan topic publishes valid data.
+            </li>
+
+            <li>
+                Configure robot mapping, localization and
+                Nav2 before enabling autonomous patrol.
+            </li>
+
+            <li>
+                Set patrol waypoints according to the actual
+                environment map.
+            </li>
+
+            <li>
+                Camera detections must be localized into map
+                coordinates before restricted-zone intrusion
+                alerts can be considered reliable.
+            </li>
+
+            <li>
+                Verify motor direction, encoder feedback,
+                obstacle detection and emergency stop operation.
+            </li>
+
+            <li>
+                Test autonomous navigation at low speed
+                in a controlled environment.
+            </li>
+
+            <li>
+                Keep the physical emergency stop accessible
+                during all robot testing.
+            </li>
+
+            <li>
+                Protect the monitoring dashboard with suitable
+                authentication and network security before
+                accessing it outside the local machine.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
