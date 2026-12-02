@@ -1,0 +1,125 @@
+
+import time
+import config
+
+from hardware.pca9685_driver import PCA9685Driver
+from utils.angle_calibration import AngleCalibration
+
+
+class ServoController:
+
+    def __init__(self):
+
+        self.driver = PCA9685Driver()
+
+        self.calibration = AngleCalibration()
+
+        self.current_angles = {}
+
+        self.initialized = False
+
+    def initialize(self):
+
+        if not self.driver.initialize():
+
+            return False
+
+        self.initialized = True
+
+        self.current_angles = {
+            finger: 90
+            for finger in config.SERVO_CHANNELS
+        }
+
+        print("[SERVO] Controller ready.")
+
+        return True
+
+    def move_finger(self, finger, target_angle):
+
+        if not self.initialized:
+
+            return False
+
+        target_angle = self.calibration.calibrate_angle(
+            finger,
+            target_angle
+        )
+
+        success = self.driver.set_angle(
+            finger,
+            target_angle
+        )
+
+        if success:
+
+            self.current_angles[finger] = target_angle
+
+        return success
+
+    def move_hand(self, target_angles):
+
+        if not self.initialized:
+            return False
+
+        target_angles = self.calibration.calibrate_all(
+            target_angles
+        )
+
+        smoothing = config.SERVO_SMOOTHING
+
+        start_angles = self.current_angles.copy()
+
+        steps = max(
+            1,
+            int(1 / smoothing)
+        )
+
+        for step in range(1, steps + 1):
+
+            for finger, target in target_angles.items():
+
+                start = start_angles.get(finger, target)
+
+                angle = (
+                    start +
+                    (target - start) * step / steps
+                )
+
+                self.driver.set_angle(
+                    finger,
+                    angle
+                )
+
+            time.sleep(config.SERVO_SPEED_DELAY)
+
+        self.current_angles.update(target_angles)
+
+        return True
+
+    def open_hand(self):
+
+        return self.move_hand(
+            config.OPEN_ANGLES
+        )
+
+    def close_hand(self):
+
+        return self.move_hand(
+            config.CLOSED_ANGLES
+        )
+
+    def stop(self):
+
+        if self.initialized:
+
+            # Stop sending commands and release PWM outputs.
+            self.release()
+
+    def release(self):
+
+        self.driver.release()
+
+        self.initialized = False
+
+        print("[SERVO] Controller stopped.")

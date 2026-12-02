@@ -1,0 +1,8 @@
+
+numpy>=1.26.4,<2.0
+opencv-python>=4.10.0
+mediapipe==0.10.21
+adafruit-blinka>=8.50.0
+adafruit-circuitpython-pca9685>=3.4.15
+adafruit-circuitpython-motor>=3.4.15
+python-dotenv>=1.0.1
