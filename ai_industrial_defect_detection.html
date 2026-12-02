@@ -1,0 +1,889 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AI Industrial Defect Detection by VJaYa Robotics. Detect scratches, cracks, dents and manufacturing defects using Raspberry Pi 5, Camera Module 3, OpenCV and Hailo-8L AI accelerator.">
+
+    <title>AI Industrial Defect Detection | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ADVANCED AI ROBOTICS PROJECT</span>
+
+        <h1>AI Industrial Defect Detection</h1>
+
+        <p>
+            Build an intelligent industrial inspection system using
+            Raspberry Pi 5, Camera Module 3, OpenCV and Hailo-8L.
+            Detect surface abnormalities such as scratches, cracks,
+            dents and other manufacturing defects using computer vision
+            and AI-powered image analysis.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            AI Industrial Defect Detection is a computer vision-based
+            quality inspection system designed to identify visual
+            abnormalities on manufactured products.
+        </p>
+
+        <p>
+            The Raspberry Pi 5 acts as the main processing computer.
+            The Raspberry Pi Camera Module 3 captures product images,
+            while OpenCV handles image preprocessing and computer
+            vision operations.
+        </p>
+
+        <p>
+            The Hailo-8L AI accelerator is used to run a compatible
+            compiled AI detection model for identifying industrial
+            defects such as scratches, cracks, dents and surface
+            abnormalities.
+        </p>
+
+        <p>
+            After inspection, the system displays the detection
+            results, draws bounding boxes around detected defects
+            and determines whether the inspected product passes
+            or fails the configured quality-control criteria.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_industrial_defect_detection/line1.png"
+             alt="AI Industrial Defect Detection Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_industrial_defect_detection/line2.png"
+             alt="AI Industrial Defect Detection Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_industrial_defect_detection/line3.png"
+             alt="AI Industrial Defect Detection Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_industrial_defect_detection/line4.png"
+             alt="AI Industrial Defect Detection Screenshot 4">
+    </div>
+
+</div>
+
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Live Camera Inspection</h3>
+                <p>
+                    Capture product images continuously using
+                    Raspberry Pi Camera Module 3.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Scratch Detection</h3>
+                <p>
+                    Identify surface scratches using a suitable
+                    trained industrial defect detection model.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Crack Detection</h3>
+                <p>
+                    Detect visible cracks and surface damage
+                    on manufactured products.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>AI-Powered Inspection</h3>
+                <p>
+                    Use the Hailo-8L AI accelerator to execute
+                    compatible machine learning models.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Bounding Box Visualization</h3>
+                <p>
+                    Display detection locations with bounding
+                    boxes and classification labels.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>PASS / FAIL Classification</h3>
+                <p>
+                    Evaluate inspected products according to
+                    configured quality-control limits.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Image Storage</h3>
+                <p>
+                    Save inspected defective and normal
+                    product images separately.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Inspection History</h3>
+                <p>
+                    Store inspection results, defect counts
+                    and image locations in an SQLite database.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Inspection Reports</h3>
+                <p>
+                    Generate JSON and CSV reports containing
+                    inspection statistics and results.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5 (8GB recommended)</li>
+            <li>Raspberry Pi Camera Module 3</li>
+            <li>Hailo-8L AI accelerator</li>
+            <li>Compatible Raspberry Pi 5 Hailo AI Kit / PCIe connection</li>
+            <li>Raspberry Pi 5 power supply</li>
+            <li>MicroSD card or suitable storage</li>
+            <li>Camera ribbon cable</li>
+            <li>Suitable camera mounting arrangement</li>
+            <li>Stable product inspection platform</li>
+            <li>Suitable LED inspection lighting</li>
+            <li>Industrial sample products for testing</li>
+        </ul>
+
+        <div class="project-note">
+            The Hailo-8L accelerator must be connected using
+            a compatible Raspberry Pi 5 PCIe interface.
+            Verify the AI Kit, FFC cable and installation
+            requirements before connecting the hardware.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi OS 64-bit or supported Ubuntu installation</li>
+            <li>Python 3</li>
+            <li>OpenCV</li>
+            <li>NumPy</li>
+            <li>Picamera2</li>
+            <li>HailoRT</li>
+            <li>Hailo Python API</li>
+            <li>Hailo-8L compatible compiled HEF model</li>
+            <li>SQLite3</li>
+            <li>Python Dotenv</li>
+            <li>Visual Studio Code (optional)</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for camera management, image capture,
+            image processing, Hailo inference, defect classification,
+            quality control and report generation.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5 and connect the
+                Raspberry Pi Camera Module 3.
+            </li>
+
+            <li>
+                Connect the Hailo-8L AI accelerator using
+                the compatible PCIe interface.
+            </li>
+
+            <li>
+                Initialize the camera using Picamera2
+                and capture the product image.
+            </li>
+
+            <li>
+                Pass the captured image to the OpenCV
+                image-processing module.
+            </li>
+
+            <li>
+                Resize and prepare the image according
+                to the selected AI model input requirements.
+            </li>
+
+            <li>
+                Send the prepared image to the Hailo-8L
+                accelerator for AI inference.
+            </li>
+
+            <li>
+                Process the model output using the
+                model-specific defect detection decoder.
+            </li>
+
+            <li>
+                Classify detected defects and draw
+                bounding boxes around their locations.
+            </li>
+
+            <li>
+                Evaluate the product using the configured
+                quality-control rules.
+            </li>
+
+            <li>
+                Display PASS or FAIL inspection results
+                and save the inspection image.
+            </li>
+
+            <li>
+                Store inspection information in the
+                SQLite database and generate reports.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- HARDWARE CONNECTIONS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi Hardware Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Connection</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Camera Module 3</td>
+                        <td>Camera ribbon connector</td>
+                        <td>Compatible Raspberry Pi camera CSI connector</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hailo-8L</td>
+                        <td>PCIe interface</td>
+                        <td>Raspberry Pi 5 PCIe FFC interface</td>
+                    </tr>
+
+                    <tr>
+                        <td>Raspberry Pi 5</td>
+                        <td>USB-C power</td>
+                        <td>Compatible Raspberry Pi power supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>LED Lighting</td>
+                        <td>External power connection</td>
+                        <td>Suitable external lighting supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>Inspection Platform</td>
+                        <td>Product positioning</td>
+                        <td>Stable camera inspection area</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The camera uses a dedicated CSI connection and
+            the Hailo accelerator uses the PCIe interface.
+            Follow the official hardware installation instructions
+            for ribbon orientation, power and connector handling.
+            Do not connect the camera or accelerator directly
+            to arbitrary GPIO pins.
+        </div>
+
+    </section>
+
+    <!-- AI DETECTION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AI COMPUTER VISION</p>
+            <h2>Industrial Defect Detection</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Defect Type</th>
+                        <th>Description</th>
+                        <th>Inspection Result</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Scratch</td>
+                        <td>Visible marks or scratches on the product surface.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Crack</td>
+                        <td>Visible cracks or fractures in the inspected material.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dent</td>
+                        <td>Unwanted surface deformation or indentation.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hole</td>
+                        <td>Unexpected holes or openings on the product.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Corrosion</td>
+                        <td>Visible rust or corrosion on the surface.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Surface Stain</td>
+                        <td>Unwanted marks or stains on the product.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                    <tr>
+                        <td>Deformation</td>
+                        <td>Unwanted changes in the product shape.</td>
+                        <td>Defect</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            Defect identification depends on the trained
+            detection model and its supported classification
+            labels. The model must be compatible with the
+            Hailo-8L accelerator.
+        </p>
+
+    </section>
+
+    <!-- INSPECTION RESULTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">QUALITY CONTROL</p>
+            <h2>Product Inspection Results</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>PASS</h3>
+                <p>
+                    The product passes the configured inspection
+                    criteria when the detected defect count is
+                    within the permitted limit.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>FAIL</h3>
+                <p>
+                    The product fails inspection when the detected
+                    defect count exceeds the configured limit.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Defect Count</h3>
+                <p>
+                    The system records the number of detected
+                    defect instances for each inspection.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Inspection History</h3>
+                <p>
+                    Store product inspection results and
+                    defect information for later analysis.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="project-note">
+            PASS and FAIL decisions depend on the configured
+            quality-control threshold. Validate the detection
+            model, inspection lighting and thresholds using
+            real product samples before production use.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application entry point and
+                    inspection system initialization.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Camera, detection, quality-control
+                    and application configuration.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>camera/</h3>
+                <p>
+                    Camera initialization, frame capture
+                    and image storage modules.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>detection/</h3>
+                <p>
+                    OpenCV processing, Hailo inference,
+                    defect detection and classification.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>inspection/</h3>
+                <p>
+                    Inspection management and
+                    PASS / FAIL quality-control logic.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>reports/</h3>
+                <p>
+                    SQLite database management and
+                    inspection report generation.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+
+            <p>
+                Download the complete AI Industrial Defect Detection
+                Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Python Requirements</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/README.md"
+               download>
+                <span>📄</span>
+                <h3>Project Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Configuration</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/camera/camera_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Manager</h3>
+                <p>camera_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/camera/image_capture.py"
+               download>
+                <span>📄</span>
+                <h3>Image Capture</h3>
+                <p>image_capture.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/detection/defect_detector.py"
+               download>
+                <span>📄</span>
+                <h3>Defect Detector</h3>
+                <p>defect_detector.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/detection/hailo_inference.py"
+               download>
+                <span>📄</span>
+                <h3>Hailo Inference</h3>
+                <p>hailo_inference.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/detection/image_processing.py"
+               download>
+                <span>📄</span>
+                <h3>Image Processing</h3>
+                <p>image_processing.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/detection/defect_classifier.py"
+               download>
+                <span>📄</span>
+                <h3>Defect Classifier</h3>
+                <p>defect_classifier.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/inspection/inspection_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Inspection Manager</h3>
+                <p>inspection_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/inspection/quality_control.py"
+               download>
+                <span>📄</span>
+                <h3>Quality Control</h3>
+                <p>quality_control.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/reports/database.py"
+               download>
+                <span>📄</span>
+                <h3>Inspection Database</h3>
+                <p>database.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/reports/report_generator.py"
+               download>
+                <span>📄</span>
+                <h3>Report Generator</h3>
+                <p>report_generator.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/ai_industrial_defect_detection/models/README.md"
+               download>
+                <span>📄</span>
+                <h3>AI Model Documentation</h3>
+                <p>models/README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Keep the downloaded Python files inside their
+            respective folders. Preserve the folder structure
+            when downloading and uploading the project to GitHub.
+            The HEF model must be obtained and configured separately.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Inspection System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>AI Industrial Defect Detection Demonstration</p>
+            <span>
+                Add your actual Raspberry Pi 5 inspection system
+                photograph or defect detection demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a compatible Raspberry Pi 5 operating
+                system and Python environment.
+            </li>
+
+            <li>
+                Verify that the Raspberry Pi Camera Module 3
+                is correctly connected and detected.
+            </li>
+
+            <li>
+                Install the HailoRT software version compatible
+                with your Hailo-8L hardware and operating system.
+            </li>
+
+            <li>
+                Use a compiled HEF model specifically
+                compatible with Hailo-8L.
+            </li>
+
+            <li>
+                Implement the correct output decoder for
+                the selected AI detection model.
+            </li>
+
+            <li>
+                Use consistent lighting to improve
+                image inspection quality.
+            </li>
+
+            <li>
+                Test the system with both defective and
+                non-defective product samples.
+            </li>
+
+            <li>
+                The OpenCV fallback performs basic visual
+                anomaly screening and is not a trained
+                industrial defect classifier.
+            </li>
+
+            <li>
+                Validate detection accuracy and quality-control
+                thresholds before using the system in
+                an actual manufacturing environment.
+            </li>
+
+            <li>
+                Keep the Raspberry Pi, camera and
+                accelerator properly mounted and protected.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
