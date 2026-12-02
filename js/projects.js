@@ -238,6 +238,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based AI industrial defect detection system with real-time defect identification.",
         page: "ai_industrial_defect_detection.html"
     },
+    {
+        id: "autonomous_pipeline_inspection_robot",
+        name: "AUTONOMOUS PIPELINE INSPECTION ROBOT",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based autonomous pipeline inspection robot with crack detection and live video streaming.",
+        page: "autonomous_pipeline_inspection_robot.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
