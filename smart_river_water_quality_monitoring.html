@@ -1,0 +1,1000 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Smart River Water Quality Monitoring by VJaYa Robotics. An advanced Raspberry Pi 5 project using pH, turbidity, temperature and GPS sensors to monitor river water quality and detect pollution indicators in real time.">
+
+    <title>Smart River Water Quality Monitoring | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI PROJECT</span>
+
+        <h1>Smart River Water Quality Monitoring</h1>
+
+        <p>
+            Build an intelligent river water quality monitoring
+            system using a Raspberry Pi 5, pH sensor, turbidity
+            sensor, waterproof temperature sensor and GPS module.
+
+            Monitor water quality parameters in real time,
+            identify unusual readings, record monitoring locations
+            and generate pollution indicator alerts through a
+            web-based monitoring dashboard.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Smart River Water Quality Monitoring System uses
+            a Raspberry Pi 5 as its main controller to collect
+            and process water quality measurements from multiple
+            sensors.
+        </p>
+
+        <p>
+            A pH sensor measures the acidity or alkalinity of
+            the water, while a turbidity sensor estimates the
+            amount of suspended particles in the water.
+            A waterproof DS18B20 temperature sensor monitors
+            water temperature.
+        </p>
+
+        <p>
+            The ADS1115 analog-to-digital converter reads the
+            analog pH and turbidity sensor outputs. A NEO-6M
+            GPS module records the geographical coordinates
+            of the monitoring location.
+        </p>
+
+        <p>
+            Python processes the collected readings and checks
+            them against configurable thresholds. The system
+            stores historical measurements in an SQLite database
+            and displays real-time information, sensor readings,
+            GPS coordinates and pollution indicator alerts
+            through a Flask-based web dashboard.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_river_water_quality_monitoring/line1.png"
+             alt="smart_river_water_quality_monitoring Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_river_water_quality_monitoring/line2.png"
+             alt="smart_river_water_quality_monitoring Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_river_water_quality_monitoring/line3.png"
+             alt="smart_river_water_quality_monitoring Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_river_water_quality_monitoring/line4.png"
+             alt="smart_river_water_quality_monitoring Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Real-Time pH Monitoring</h3>
+                <p>
+                    Measure the acidity and alkalinity of river
+                    water using a pH sensor and identify readings
+                    outside the configured reference range.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Turbidity Monitoring</h3>
+                <p>
+                    Estimate water cloudiness caused by suspended
+                    particles using a turbidity sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Water Temperature Monitoring</h3>
+                <p>
+                    Measure water temperature using a waterproof
+                    DS18B20 digital temperature sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>GPS Location Tracking</h3>
+                <p>
+                    Record latitude and longitude coordinates
+                    using a NEO-6M GPS module to identify
+                    monitoring locations.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Pollution Indicator Detection</h3>
+                <p>
+                    Compare sensor measurements against
+                    configurable thresholds and generate
+                    alerts for unusual readings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Live Monitoring Dashboard</h3>
+                <p>
+                    Display water quality readings, sensor
+                    status, GPS information and historical
+                    charts through a web interface.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Historical Data Storage</h3>
+                <p>
+                    Store sensor measurements, timestamps,
+                    GPS coordinates and alerts in an SQLite
+                    database.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>CSV Report Generation</h3>
+                <p>
+                    Export collected water quality measurements
+                    into CSV reports for further analysis.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5</li>
+            <li>Analog pH sensor module and probe</li>
+            <li>Water turbidity sensor module</li>
+            <li>DS18B20 waterproof temperature sensor</li>
+            <li>NEO-6M GPS module with antenna</li>
+            <li>ADS1115 16-bit analog-to-digital converter</li>
+            <li>Suitable Raspberry Pi power supply</li>
+            <li>MicroSD card with Ubuntu or Raspberry Pi OS</li>
+            <li>Waterproof electronics enclosure</li>
+            <li>Waterproof cable glands and sensor cables</li>
+            <li>Jumper wires and connecting cables</li>
+            <li>DS18B20 pull-up resistor (typically 4.7kΩ)</li>
+            <li>Suitable voltage conditioning components</li>
+        </ul>
+
+        <div class="project-note">
+            Raspberry Pi GPIO operates at 3.3V and does not
+            provide analog input pins. Use the ADS1115 for
+            analog sensor measurements. Ensure that the pH
+            and turbidity sensor outputs never exceed the
+            configured ADC input voltage range.
+
+            Keep the Raspberry Pi and electronic modules
+            protected inside a suitable waterproof enclosure.
+            Only the appropriate sensor probes should be
+            exposed to river water.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Ubuntu 24.04 or Raspberry Pi OS</li>
+            <li>Python 3</li>
+            <li>Flask web framework</li>
+            <li>Adafruit ADS1x15 library</li>
+            <li>Adafruit Blinka</li>
+            <li>w1thermsensor library</li>
+            <li>PySerial library</li>
+            <li>Pynmea2 GPS parsing library</li>
+            <li>SMBus2 library</li>
+            <li>Python-dotenv</li>
+            <li>SQLite database</li>
+            <li>HTML, CSS and JavaScript</li>
+            <li>Chart.js for monitoring charts</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for sensor communication, water quality
+            processing, pollution detection, database storage,
+            GPS tracking and dashboard management.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5 and connect the
+                required water quality sensors.
+            </li>
+
+            <li>
+                The pH sensor measures the acidity or
+                alkalinity of the river water.
+            </li>
+
+            <li>
+                The turbidity sensor measures the optical
+                response of the water to estimate suspended
+                particles.
+            </li>
+
+            <li>
+                The waterproof DS18B20 sensor measures
+                the water temperature.
+            </li>
+
+            <li>
+                The ADS1115 converts the analog pH and
+                turbidity sensor outputs into digital readings.
+            </li>
+
+            <li>
+                The Raspberry Pi collects the sensor
+                measurements using Python modules.
+            </li>
+
+            <li>
+                The NEO-6M GPS module provides geographical
+                coordinates of the monitoring location.
+            </li>
+
+            <li>
+                The water quality monitoring module processes
+                and organizes the collected sensor readings.
+            </li>
+
+            <li>
+                The pollution detection module compares
+                measurements against configured thresholds
+                and generates alerts when unusual readings
+                are detected.
+            </li>
+
+            <li>
+                The database module stores the measurements,
+                timestamps, GPS coordinates and alert information.
+            </li>
+
+            <li>
+                The Flask web server provides sensor readings
+                and historical information through API endpoints.
+            </li>
+
+            <li>
+                The monitoring dashboard displays live
+                readings, charts, GPS information and
+                pollution indicator notifications.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>ADS1115</td>
+                        <td>VDD</td>
+                        <td>3.3V (Pin 1)</td>
+                    </tr>
+
+                    <tr>
+                        <td>ADS1115</td>
+                        <td>GND</td>
+                        <td>GND (Pin 6)</td>
+                    </tr>
+
+                    <tr>
+                        <td>ADS1115</td>
+                        <td>SDA</td>
+                        <td>GPIO 2 / SDA (Pin 3)</td>
+                    </tr>
+
+                    <tr>
+                        <td>ADS1115</td>
+                        <td>SCL</td>
+                        <td>GPIO 3 / SCL (Pin 5)</td>
+                    </tr>
+
+                    <tr>
+                        <td>pH Sensor</td>
+                        <td>Analog Output</td>
+                        <td>ADS1115 A0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Turbidity Sensor</td>
+                        <td>Analog Output</td>
+                        <td>ADS1115 A1</td>
+                    </tr>
+
+                    <tr>
+                        <td>DS18B20</td>
+                        <td>VDD</td>
+                        <td>3.3V (Pin 1)</td>
+                    </tr>
+
+                    <tr>
+                        <td>DS18B20</td>
+                        <td>DATA</td>
+                        <td>GPIO 4 (Pin 7)</td>
+                    </tr>
+
+                    <tr>
+                        <td>DS18B20</td>
+                        <td>GND</td>
+                        <td>GND (Pin 9)</td>
+                    </tr>
+
+                    <tr>
+                        <td>NEO-6M GPS</td>
+                        <td>TX</td>
+                        <td>GPIO 15 / RXD (Pin 10)</td>
+                    </tr>
+
+                    <tr>
+                        <td>NEO-6M GPS</td>
+                        <td>RX</td>
+                        <td>GPIO 14 / TXD (Pin 8)</td>
+                    </tr>
+
+                    <tr>
+                        <td>NEO-6M GPS</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            Enable I2C, 1-Wire and UART on the Raspberry Pi
+            before running the hardware application.
+
+            Use an appropriate voltage divider or signal
+            conditioning circuit if the analog sensor output
+            exceeds the ADS1115 input range. Verify the GPS
+            module's supply and UART logic voltage requirements.
+
+            The DS18B20 DATA line requires a suitable pull-up
+            resistor. All connected modules must share a
+            common ground where required.
+        </div>
+
+    </section>
+
+    <!-- WATER QUALITY PARAMETERS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WATER QUALITY MONITORING</p>
+            <h2>Monitored Water Parameters</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Sensor</th>
+                        <th>Measurement</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>pH</td>
+                        <td>pH Sensor</td>
+                        <td>Acidity and alkalinity (pH)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Turbidity</td>
+                        <td>Turbidity Sensor</td>
+                        <td>Water cloudiness (NTU after calibration)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Temperature</td>
+                        <td>DS18B20</td>
+                        <td>Water temperature (°C)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Latitude</td>
+                        <td>NEO-6M GPS</td>
+                        <td>Geographical latitude</td>
+                    </tr>
+
+                    <tr>
+                        <td>Longitude</td>
+                        <td>NEO-6M GPS</td>
+                        <td>Geographical longitude</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The system uses these parameters to monitor
+            water quality conditions and identify unusual
+            measurements. Turbidity readings must be
+            calibrated against known standards before
+            being interpreted as NTU values.
+        </p>
+
+    </section>
+
+    <!-- POLLUTION DETECTION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">POLLUTION INDICATOR DETECTION</p>
+            <h2>Monitoring Thresholds</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Parameter</th>
+                        <th>Example Reference</th>
+                        <th>Detection Condition</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>pH</td>
+                        <td>6.5 – 8.5</td>
+                        <td>Outside configured range</td>
+                    </tr>
+
+                    <tr>
+                        <td>Turbidity</td>
+                        <td>5 NTU (example threshold)</td>
+                        <td>Above configured threshold</td>
+                    </tr>
+
+                    <tr>
+                        <td>Temperature</td>
+                        <td>35 °C (example threshold)</td>
+                        <td>Above configured threshold</td>
+                    </tr>
+
+                    <tr>
+                        <td>GPS</td>
+                        <td>Valid GPS fix</td>
+                        <td>Location unavailable</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            These are configurable demonstration thresholds,
+            not universal river-water pollution limits.
+            Applicable environmental standards depend on
+            water-body classification, location and intended use.
+
+            The system detects unusual sensor readings;
+            it does not identify specific chemical pollutants
+            or replace laboratory water-quality testing.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application entry point, sensor
+                    initialization and monitoring execution.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Hardware configuration, sensor settings,
+                    calibration values and monitoring thresholds.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensors/</h3>
+                <p>
+                    Separate modules for pH, turbidity,
+                    temperature and GPS sensor communication.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>monitoring/</h3>
+                <p>
+                    Water quality processing, pollution
+                    detection and data logging modules.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>database/</h3>
+                <p>
+                    SQLite database initialization,
+                    sensor readings and historical data storage.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>dashboard/</h3>
+                <p>
+                    Flask application, API routes and
+                    HTML dashboard template.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>utils/</h3>
+                <p>
+                    Sensor calibration and measurement
+                    validation utilities.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>static/</h3>
+                <p>
+                    Dashboard CSS styles, JavaScript charts
+                    and interface images.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Smart River Water Quality
+                Monitoring project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Python Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Python Dependencies</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/README.md"
+               download>
+                <span>📄</span>
+                <h3>Project Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Configuration</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/sensors/ph_sensor.py"
+               download>
+                <span>📄</span>
+                <h3>pH Sensor Module</h3>
+                <p>sensors/ph_sensor.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/sensors/turbidity_sensor.py"
+               download>
+                <span>📄</span>
+                <h3>Turbidity Sensor Module</h3>
+                <p>sensors/turbidity_sensor.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/sensors/temperature_sensor.py"
+               download>
+                <span>📄</span>
+                <h3>Temperature Sensor Module</h3>
+                <p>sensors/temperature_sensor.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/sensors/gps_module.py"
+               download>
+                <span>📄</span>
+                <h3>GPS Module</h3>
+                <p>sensors/gps_module.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/monitoring/water_quality.py"
+               download>
+                <span>📄</span>
+                <h3>Water Quality Monitoring</h3>
+                <p>monitoring/water_quality.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/monitoring/pollution_detection.py"
+               download>
+                <span>📄</span>
+                <h3>Pollution Detection</h3>
+                <p>monitoring/pollution_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/monitoring/data_logger.py"
+               download>
+                <span>📄</span>
+                <h3>Data Logger</h3>
+                <p>monitoring/data_logger.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/database/database_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Database Manager</h3>
+                <p>database/database_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/dashboard/app.py"
+               download>
+                <span>📄</span>
+                <h3>Dashboard Application</h3>
+                <p>dashboard/app.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/dashboard/routes.py"
+               download>
+                <span>📄</span>
+                <h3>Dashboard API Routes</h3>
+                <p>dashboard/routes.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_river_water_quality_monitoring/utils/sensor_calibration.py"
+               download>
+                <span>📄</span>
+                <h3>Sensor Calibration</h3>
+                <p>utils/sensor_calibration.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            The complete source folder also contains the
+            package initialization files, dashboard HTML,
+            CSS and JavaScript files.
+
+            Create the download directory structure to match
+            these links in your website repository.
+            The SQLite database and logs are generated
+            automatically when the application runs.
+        </div>
+
+    </section>
+
+    <!-- DASHBOARD DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">MONITORING DASHBOARD</p>
+            <h2>Water Quality Monitoring Interface</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Smart River Water Quality Dashboard</p>
+            <span>
+                Add your actual Raspberry Pi monitoring
+                dashboard screenshot here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- PROJECT DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Smart River Water Quality Monitoring Demonstration</p>
+            <span>
+                Add your actual river monitoring prototype
+                photograph or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Enable I2C, 1-Wire and UART interfaces
+                before connecting the hardware sensors.
+            </li>
+
+            <li>
+                Calibrate the pH sensor using suitable
+                standard buffer solutions before taking
+                actual water quality measurements.
+            </li>
+
+            <li>
+                Calibrate the turbidity sensor against
+                known turbidity standards before using
+                its readings as NTU values.
+            </li>
+
+            <li>
+                Ensure that analog sensor output voltages
+                remain within the ADS1115 input voltage
+                limits.
+            </li>
+
+            <li>
+                Verify the GPS module's UART voltage levels
+                and serial communication configuration.
+            </li>
+
+            <li>
+                Use a suitable waterproof enclosure to
+                protect the Raspberry Pi and electronic
+                components from moisture.
+            </li>
+
+            <li>
+                Test the temperature sensor and GPS module
+                separately before integrating all sensors.
+            </li>
+
+            <li>
+                Use properly calibrated measurements
+                when evaluating water quality conditions.
+            </li>
+
+            <li>
+                Sensor readings are pollution indicators
+                and do not identify every chemical or
+                biological contaminant.
+            </li>
+
+            <li>
+                Laboratory testing is required for
+                comprehensive environmental water quality
+                assessment.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
