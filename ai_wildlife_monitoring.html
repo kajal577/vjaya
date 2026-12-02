@@ -1,0 +1,393 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Wildlife Monitoring System using Raspberry Pi 5, Camera Module 3, YOLO AI detection and USB GPS by VJaYa Robotics.">
+    <title>AI Wildlife Monitoring System | VJaYa Robotics</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">V<span>J</span>AYA<span class="brand-dot">.</span></a>
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <section class="project-detail-hero">
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+        <span class="project-tag">RASPBERRY PI AI PROJECT</span>
+        <h1>AI Wildlife Monitoring System</h1>
+        <p>Monitor wildlife using a Raspberry Pi 5, Camera Module 3 and AI-based object detection. Capture animal images, record GPS coordinates, save detection records and receive Telegram alerts when supported animals are detected.</p>
+        <a href="#project-overview" class="button primary">Explore Project</a>
+    </section>
+
+    <section class="project-content-section" id="project-overview">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>This project uses a Raspberry Pi 5 as its main processing unit. The Raspberry Pi Camera Module 3 captures images of the surrounding environment, and an AI object detection model processes the captured frames to identify supported animal categories.</p>
+
+        <p>When an animal is detected, the system saves the captured image, records the detection information and obtains GPS coordinates from the connected USB GPS module when a valid GPS fix is available.</p>
+
+        <p>The system can also send a Telegram notification containing the detected animal information and captured photograph.</p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_wildlife_monitoring/line1.png"
+             alt="AI Wildlife Monitoring System Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_wildlife_monitoring/line2.png"
+             alt="AI Wildlife Monitoring System Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_wildlife_monitoring/line3.png"
+             alt="AI Wildlife Monitoring System Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_wildlife_monitoring/line4.png"
+             alt="AI Wildlife Monitoring System Screenshot 4">
+    </div>
+
+</div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>AI Animal Detection</h3>
+                <p>Use a YOLO object detection model to identify supported animal categories from camera images.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Camera Monitoring</h3>
+                <p>Capture images continuously using the Raspberry Pi Camera Module 3.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>GPS Location Tracking</h3>
+                <p>Record the geographical coordinates of wildlife detections using a USB GPS module.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Telegram Notifications</h3>
+                <p>Send detection alerts and captured animal photographs through a Telegram bot.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Image Storage</h3>
+                <p>Save detected animal images with timestamps and detection information.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Detection History</h3>
+                <p>Maintain a CSV record containing animal categories, confidence scores, timestamps and GPS coordinates.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5 (8GB RAM)</li>
+            <li>Raspberry Pi Camera Module 3</li>
+            <li>USB GPS Module</li>
+            <li>MicroSD Card</li>
+            <li>Raspberry Pi 5 Power Supply</li>
+            <li>Camera ribbon cable</li>
+            <li>USB cable or suitable enclosure for GPS module</li>
+            <li>Weather-resistant camera enclosure for outdoor deployment</li>
+        </ul>
+
+        <div class="project-note">Connect the Camera Module 3 using the compatible camera ribbon cable. Connect the USB GPS module to a Raspberry Pi USB port. Power off the Raspberry Pi before connecting or disconnecting the camera ribbon cable.</div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Ubuntu 24.04</li>
+            <li>Python 3</li>
+            <li>Ultralytics YOLO</li>
+            <li>OpenCV</li>
+            <li>Picamera2 or a supported camera interface</li>
+            <li>PySerial</li>
+            <li>pynmea2</li>
+            <li>Python Dotenv</li>
+            <li>Requests</li>
+            <li>Telegram Bot API</li>
+        </ul>
+
+        <div class="project-note">Camera Module 3 support depends on the installed camera stack. Verify camera compatibility on Ubuntu 24.04 before running the complete application. Raspberry Pi OS is generally the easier supported setup for Raspberry Pi camera software.</div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+            <li>The Raspberry Pi initializes the camera, AI detection model and GPS module.</li>
+            <li>The camera continuously captures images of the surrounding environment.</li>
+            <li>The YOLO model processes the captured images and detects supported animal categories.</li>
+            <li>When an animal is detected, the system extracts its category, confidence score and bounding box.</li>
+            <li>The GPS module provides the current coordinates when a valid GPS fix is available.</li>
+            <li>The system saves the captured image and records the detection information in a CSV file.</li>
+            <li>The Telegram bot sends an alert with the detected animal photograph and available location information.</li>
+        </ol>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">AI DETECTION / GPS LOGIC</p>
+            <h2>Wildlife Detection Information</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+            <table class="project-table">
+                <thead>
+                    <tr>
+                        <th>Detection Information</th>
+                        <th>System Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Animal detected</td>
+                        <td>Identify the supported animal category</td>
+                    </tr>
+                    <tr>
+                        <td>Confidence score</td>
+                        <td>Record the model's detection confidence</td>
+                    </tr>
+                    <tr>
+                        <td>Bounding box</td>
+                        <td>Locate the detected animal in the image</td>
+                    </tr>
+                    <tr>
+                        <td>Valid GPS fix</td>
+                        <td>Record latitude and longitude</td>
+                    </tr>
+                    <tr>
+                        <td>Image capture</td>
+                        <td>Save the detection photograph</td>
+                    </tr>
+                    <tr>
+                        <td>Animal detection event</td>
+                        <td>Send a Telegram notification</td>
+                    </tr>
+                    <tr>
+                        <td>No animal detected</td>
+                        <td>Continue camera monitoring</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="project-note">The default YOLO COCO model supports categories such as bird, cat, dog, horse, sheep, cow, elephant, bear, zebra and giraffe. It does not automatically identify every wildlife species. A suitable wildlife-specific model is needed for animals such as tigers, deer and leopards.</div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>Main application loop and wildlife monitoring workflow.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>Camera, AI, GPS, Telegram and storage configuration.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>camera.py</h3>
+                <p>Camera initialization, frame capture and shutdown.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>detector.py</h3>
+                <p>YOLO model loading and animal object detection.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>gps.py</h3>
+                <p>USB GPS serial communication and coordinate reading.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>notifier.py</h3>
+                <p>Telegram photograph and detection notifications.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>storage.py</h3>
+                <p>Detection image saving and CSV logging.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>requirements.txt / .env.example</h3>
+                <p>Python dependencies and environment configuration template.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <section class="project-content-section" id="source-code">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>Download the individual Python files used in the AI Wildlife Monitoring System.</p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/main.py" download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/config.py" download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/camera.py" download>
+                <span>📄</span>
+                <h3>Camera Module</h3>
+                <p>camera.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/detector.py" download>
+                <span>📄</span>
+                <h3>AI Detection Module</h3>
+                <p>detector.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/gps.py" download>
+                <span>📄</span>
+                <h3>GPS Module</h3>
+                <p>gps.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/notifier.py" download>
+                <span>📄</span>
+                <h3>Notification Module</h3>
+                <p>notifier.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/wildlife_monitor/storage.py" download>
+                <span>📄</span>
+                <h3>Storage Module</h3>
+                <p>storage.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/requirements.txt" download>
+                <span>📄</span>
+                <h3>Python Requirements</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card" href="source/ai_wildlife_monitoring/README.md" download>
+                <span>📄</span>
+                <h3>Project Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">These download links use the expected source-folder structure. Keep your Telegram bot token and other private credentials in your local .env file. Do not upload private credentials to GitHub.</div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>AI Wildlife Monitoring Demonstration</p>
+            <span>Add your actual wildlife detection photograph or project demonstration video here.</span>
+        </div>
+    </section>
+
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Verify Raspberry Pi Camera Module 3 compatibility with your installed operating system and camera software.</li>
+            <li>Connect the camera ribbon cable in the correct orientation and disconnect Raspberry Pi power before changing the connection.</li>
+            <li>Check the USB GPS serial device name and baud rate before starting the monitoring application.</li>
+            <li>Allow the GPS module enough time to obtain a valid satellite fix before relying on location records.</li>
+            <li>Use a stable power supply for Raspberry Pi 5 and a suitable weather-resistant enclosure for outdoor deployment.</li>
+            <li>Keep Telegram bot tokens and private configuration values out of public repositories.</li>
+            <li>Do not approach, disturb or feed wild animals during monitoring or deployment.</li>
+        </ul>
+    </section>
+
+    <section class="project-content-section">
+        <a href="projects.html" class="button secondary">← Back to Robotics Projects</a>
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
