@@ -259,6 +259,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based AI autonomous security patrol robot with real-time monitoring and alerting capabilities.",
         page: "ai_autonomous_security_patrol_robot.html"
     },
+    {
+        id: "ai_gesture_controlled_robotic_hand",
+        name: "AI GESTURE-CONTROLLED ROBOTIC HAND",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based AI gesture-controlled robotic hand with real-time finger movement reproduction.",
+        page: "ai_gesture_controlled_robotic_hand.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
