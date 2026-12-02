@@ -252,6 +252,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based smart river water quality monitoring system with real-time parameter tracking.",
         page: "smart_river_water_quality_monitoring.html"
     },
+    {
+        id: "ai_autonomous_security_patrol_robot",
+        name: "AI AUTONOMOUS SECURITY PATROL ROBOT",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based AI autonomous security patrol robot with real-time monitoring and alerting capabilities.",
+        page: "ai_autonomous_security_patrol_robot.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
