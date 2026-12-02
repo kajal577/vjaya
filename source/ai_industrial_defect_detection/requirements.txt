@@ -1,0 +1,5 @@
+
+numpy>=1.26,<3
+opencv-python>=4.8
+python-dotenv>=1.0
+Pillow>=10.0
