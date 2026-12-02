@@ -224,6 +224,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based sign language translator with gesture recognition and text-to-speech capabilities.",
         page: "sign_language_translator.html"
     },
+    {
+        id: "ai_wildlife_monitoring",
+        name: "AI WILDLIFE MONITORING SYSTEM",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based AI wildlife monitoring system with real-time animal detection and GPS tracking.",
+        page: "ai_wildlife_monitoring.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
