@@ -245,6 +245,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based autonomous pipeline inspection robot with crack detection and live video streaming.",
         page: "autonomous_pipeline_inspection_robot.html"
     },
+    {
+        id: "smart_river_water_quality_monitoring",
+        name: "SMART RIVER WATER QUALITY MONITORING",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based smart river water quality monitoring system with real-time parameter tracking.",
+        page: "smart_river_water_quality_monitoring.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
