@@ -1,0 +1,7 @@
+
+ultralytics
+opencv-python-headless
+python-dotenv
+requests
+pyserial
+pynmea2
