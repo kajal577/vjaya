@@ -231,6 +231,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based AI wildlife monitoring system with real-time animal detection and GPS tracking.",
         page: "ai_wildlife_monitoring.html"
     },
+    {
+        id: "ai_industrial_defect_detection",
+        name: "AI INDUSTRIAL DEFECT DETECTION",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based AI industrial defect detection system with real-time defect identification.",
+        page: "ai_industrial_defect_detection.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
