@@ -1,0 +1,857 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Autonomous Pipeline Inspection Robot by VJaYa Robotics. A Raspberry Pi 5 based robot that inspects pipelines, detects possible cracks, captures inspection images and streams live video.">
+
+    <title>Autonomous Pipeline Inspection Robot | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI ROBOTICS PROJECT</span>
+
+        <h1>Autonomous Pipeline Inspection Robot</h1>
+
+        <p>
+            Build an autonomous pipeline inspection robot using
+            Raspberry Pi 5, a camera module, motor driver and
+            distance sensors. The robot travels through pipelines,
+            captures inspection footage, detects possible cracks
+            and provides live video monitoring.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Autonomous Pipeline Inspection Robot uses a
+            Raspberry Pi 5 as its main processing unit. It controls
+            the robot's motors, receives sensor readings and manages
+            the inspection camera.
+        </p>
+
+        <p>
+            A camera captures images and video of the internal
+            pipeline surface. OpenCV image-processing techniques
+            analyze the captured images and identify regions that
+            may contain cracks or surface irregularities.
+        </p>
+
+        <p>
+            The robot uses distance sensors to detect obstacles
+            inside the pipeline. Its navigation system can move
+            forward and stop when an obstacle is detected.
+            A web-based dashboard provides motor controls,
+            inspection status and live video streaming.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/autonomous_pipeline_inspection_robot/line1.png"
+             alt="autonomous_pipeline_inspection_robot Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/autonomous_pipeline_inspection_robot/line2.png"
+             alt="autonomous_pipeline_inspection_robot Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/autonomous_pipeline_inspection_robot/line3.png"
+             alt="autonomous_pipeline_inspection_robot Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/autonomous_pipeline_inspection_robot/line4.png"
+             alt="autonomous_pipeline_inspection_robot Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Autonomous Movement</h3>
+                <p>
+                    Move the robot forward inside a pipeline
+                    using the motor control and navigation system.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Live Camera Streaming</h3>
+                <p>
+                    Monitor the internal pipeline surface through
+                    a live camera stream.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Crack Detection</h3>
+                <p>
+                    Analyze captured pipeline images using
+                    OpenCV to identify possible crack-like regions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Obstacle Detection</h3>
+                <p>
+                    Use an ultrasonic distance sensor to detect
+                    nearby obstacles and stop the robot.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Inspection Image Capture</h3>
+                <p>
+                    Capture and save pipeline images during
+                    inspection for later examination.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Inspection Reports</h3>
+                <p>
+                    Generate inspection reports containing
+                    captured images, timestamps and detection results.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5</li>
+            <li>Raspberry Pi Camera Module or compatible USB camera</li>
+            <li>L298N dual H-bridge motor driver</li>
+            <li>DC geared motors</li>
+            <li>Robot chassis with suitable pipeline wheels</li>
+            <li>HC-SR04 ultrasonic distance sensor</li>
+            <li>Suitable motor battery pack</li>
+            <li>Raspberry Pi power supply</li>
+            <li>Jumper wires and connectors</li>
+            <li>Voltage divider for ultrasonic Echo signal</li>
+            <li>Suitable protective enclosure</li>
+        </ul>
+
+        <div class="project-note">
+            The Raspberry Pi GPIO pins use 3.3V logic and are not
+            5V tolerant. Connect the HC-SR04 Echo output through
+            a suitable voltage divider or logic-level converter.
+            Use a separate suitable motor power supply and connect
+            the motor driver ground to Raspberry Pi ground.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi OS or compatible Linux operating system</li>
+            <li>Python 3</li>
+            <li>OpenCV</li>
+            <li>NumPy</li>
+            <li>FastAPI</li>
+            <li>Uvicorn</li>
+            <li>gpiozero</li>
+            <li>lgpio</li>
+            <li>Picamera2 (for Raspberry Pi Camera Module)</li>
+            <li>Python-dotenv</li>
+            <li>Web browser for the monitoring dashboard</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for camera management, motor control,
+            obstacle detection, crack detection, navigation,
+            inspection management, API communication and
+            report generation.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5, camera, motor driver
+                and sensor modules.
+            </li>
+
+            <li>
+                Start the Python application on the Raspberry Pi.
+            </li>
+
+            <li>
+                Initialize the camera, motors and ultrasonic
+                distance sensor.
+            </li>
+
+            <li>
+                Open the robot monitoring dashboard using
+                a web browser.
+            </li>
+
+            <li>
+                Start the live camera stream to monitor
+                the pipeline interior.
+            </li>
+
+            <li>
+                Start the inspection process to capture
+                pipeline images at regular intervals.
+            </li>
+
+            <li>
+                The image-processing module analyzes captured
+                images and identifies possible crack-like regions.
+            </li>
+
+            <li>
+                The ultrasonic sensor measures the distance
+                to obstacles in front of the robot.
+            </li>
+
+            <li>
+                The navigation system stops the robot when
+                an obstacle is detected within the configured
+                safety distance.
+            </li>
+
+            <li>
+                Captured images and inspection results are
+                saved for generating an inspection report.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi 5 Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN1</td>
+                        <td>GPIO17</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN2</td>
+                        <td>GPIO27</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN3</td>
+                        <td>GPIO22</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN4</td>
+                        <td>GPIO23</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-SR04</td>
+                        <td>TRIG</td>
+                        <td>GPIO5</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-SR04</td>
+                        <td>ECHO</td>
+                        <td>GPIO6 through voltage divider</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-SR04</td>
+                        <td>VCC</td>
+                        <td>Suitable 5V supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-SR04</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>Camera</td>
+                        <td>CSI Connector</td>
+                        <td>Raspberry Pi Camera Connector</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            These connections match the example project configuration.
+            Check the actual motor driver module and camera connector
+            before wiring. The L298N enable pins must be configured
+            correctly for motor operation. Never connect a 5V Echo
+            signal directly to a Raspberry Pi GPIO pin.
+        </div>
+
+    </section>
+
+    <!-- ROBOT CONTROL -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">ROBOT CONTROL</p>
+            <h2>Inspection Control Options</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Control</th>
+                        <th>Robot Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Forward</td>
+                        <td>Move the robot forward</td>
+                    </tr>
+
+                    <tr>
+                        <td>Backward</td>
+                        <td>Move the robot backward</td>
+                    </tr>
+
+                    <tr>
+                        <td>Left</td>
+                        <td>Turn the robot left</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right</td>
+                        <td>Turn the robot right</td>
+                    </tr>
+
+                    <tr>
+                        <td>Stop</td>
+                        <td>Stop both motors</td>
+                    </tr>
+
+                    <tr>
+                        <td>Start Navigation</td>
+                        <td>Start basic autonomous forward movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pause Navigation</td>
+                        <td>Pause autonomous movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Start Inspection</td>
+                        <td>Begin image capture and inspection</td>
+                    </tr>
+
+                    <tr>
+                        <td>Emergency Stop</td>
+                        <td>Stop the robot motors immediately</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The example navigation system performs basic forward
+            movement and stops when an obstacle is detected.
+            It does not automatically navigate around obstacles.
+            Crack-like image detections are preliminary image
+            processing results and require validation before
+            being used for real pipeline safety decisions.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application entry point and API server startup.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Hardware pin assignments, camera settings,
+                    navigation parameters and storage paths.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>camera/</h3>
+                <p>
+                    Camera initialization, image capture
+                    and live video streaming.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>motors/</h3>
+                <p>
+                    Motor initialization, speed control
+                    and robot movement functions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensors/</h3>
+                <p>
+                    Ultrasonic distance measurement
+                    and obstacle detection.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>detection/</h3>
+                <p>
+                    OpenCV image processing and
+                    preliminary crack-like region detection.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>navigation/</h3>
+                <p>
+                    Basic autonomous forward movement,
+                    obstacle monitoring and navigation control.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>inspection/</h3>
+                <p>
+                    Inspection session management,
+                    image capture and detection records.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>backend/</h3>
+                <p>
+                    FastAPI endpoints for robot control,
+                    inspection status and video streaming.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>reports/</h3>
+                <p>
+                    JSON and HTML inspection report generation.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>storage/</h3>
+                <p>
+                    Stores captured pipeline images
+                    and generated inspection reports.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Autonomous Pipeline
+                Inspection Robot Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Dependencies</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/README.md"
+               download>
+                <span>📄</span>
+                <h3>Project Guide</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Settings</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/camera/camera_module.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Module</h3>
+                <p>camera_module.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/camera/video_stream.py"
+               download>
+                <span>📄</span>
+                <h3>Video Streaming</h3>
+                <p>video_stream.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/motors/motor_control.py"
+               download>
+                <span>📄</span>
+                <h3>Motor Control</h3>
+                <p>motor_control.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/sensors/obstacle_detection.py"
+               download>
+                <span>📄</span>
+                <h3>Obstacle Detection</h3>
+                <p>obstacle_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/detection/crack_detection.py"
+               download>
+                <span>📄</span>
+                <h3>Crack Detection</h3>
+                <p>crack_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/detection/image_processing.py"
+               download>
+                <span>📄</span>
+                <h3>Image Processing</h3>
+                <p>image_processing.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/navigation/autonomous_navigation.py"
+               download>
+                <span>📄</span>
+                <h3>Autonomous Navigation</h3>
+                <p>autonomous_navigation.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/inspection/inspection_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Inspection Manager</h3>
+                <p>inspection_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/backend/api.py"
+               download>
+                <span>📄</span>
+                <h3>Backend API</h3>
+                <p>api.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/autonomous_pipeline_inspection_robot/reports/report_generator.py"
+               download>
+                <span>📄</span>
+                <h3>Report Generator</h3>
+                <p>report_generator.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Keep the downloaded files in the same folder structure
+            as the original Python project. Create the storage
+            subfolders captured_images and inspection_reports
+            inside the storage directory. The application also
+            creates these folders automatically when config.py runs.
+            Update download paths if your repository uses a different
+            source-folder structure.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robot Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Autonomous Pipeline Inspection Robot Demonstration</p>
+            <span>
+                Add your actual robot photograph or pipeline
+                inspection demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a suitable Raspberry Pi 5 power supply
+                for stable operation.
+            </li>
+
+            <li>
+                Never connect the HC-SR04 Echo output directly
+                to a Raspberry Pi GPIO pin. Use a voltage divider
+                or compatible level shifter.
+            </li>
+
+            <li>
+                Use an external motor power supply suitable
+                for the motors and motor driver.
+            </li>
+
+            <li>
+                Connect the Raspberry Pi and motor driver
+                grounds together.
+            </li>
+
+            <li>
+                Check the robot's dimensions and wheel arrangement
+                before entering a pipeline.
+            </li>
+
+            <li>
+                Test the motors and obstacle sensor before
+                attempting an inspection.
+            </li>
+
+            <li>
+                Keep an emergency stop control accessible
+                during robot operation.
+            </li>
+
+            <li>
+                The example crack detection uses basic image
+                processing. It is not a validated industrial
+                pipeline defect detection system.
+            </li>
+
+            <li>
+                Test the robot in a safe pipe model before
+                attempting inspection in an actual pipeline.
+            </li>
+
+            <li>
+                Disconnect power before changing hardware wiring.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
