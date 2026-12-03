@@ -273,6 +273,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based AI smart attendance system with real-time face recognition and attendance tracking.",
         page: "ai_smart_attendance.html"
     },
+     {
+        id: "smart_air_pollution_monitoring_network",
+        name: "SMART AIR POLLUTION MONITORING NETWORK",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based smart air pollution monitoring network with real-time parameter tracking.",
+        page: "smart_air_pollution_monitoring_network.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
