@@ -1,0 +1,876 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="AI Smart Attendance System by VJaYa Robotics. A Raspberry Pi 5 based face recognition attendance system using Camera Module 3, Python, OpenCV, Flask and SQLite.">
+
+    <title>AI Smart Attendance System | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI AI PROJECT</span>
+
+        <h1>AI Smart Attendance System</h1>
+
+        <p>
+            Build an intelligent attendance management system using
+            Raspberry Pi 5, Camera Module 3, Python and OpenCV.
+            Automatically detect and recognize registered faces,
+            record attendance with date and time, and manage
+            attendance records through a web-based dashboard.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The AI Smart Attendance System uses Raspberry Pi 5
+            as its main computing platform. A Raspberry Pi Camera
+            Module 3 captures live video frames and sends them
+            to the Python-based image processing system.
+        </p>
+
+        <p>
+            OpenCV is used to detect human faces from the camera
+            feed. The Local Binary Patterns Histograms (LBPH)
+            recognition algorithm compares detected faces with
+            previously registered face samples to identify
+            enrolled individuals.
+        </p>
+
+        <p>
+            When a registered person is recognized, the system
+            automatically records their name, date and time
+            in an SQLite database. A Flask-based web dashboard
+            displays attendance statistics, camera status,
+            registration options and attendance records.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_smart_attendance/line1.png"
+             alt="AI Smart Attendance System Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_smart_attendance/line2.png"
+             alt="AI Smart Attendance System Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_smart_attendance/line3.png"
+             alt="AI Smart Attendance System Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/ai_smart_attendance/line4.png"
+             alt="AI Smart Attendance System Screenshot 4">
+    </div>
+
+</div>
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Real-Time Face Detection</h3>
+                <p>
+                    Detect human faces from the live Raspberry Pi
+                    Camera Module 3 video stream using OpenCV.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Face Registration</h3>
+                <p>
+                    Register students or employees by capturing
+                    and storing multiple face samples.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>AI Face Recognition</h3>
+                <p>
+                    Identify registered individuals using the
+                    OpenCV LBPH face recognition algorithm.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Attendance</h3>
+                <p>
+                    Record recognized individuals with their
+                    attendance date and time automatically.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Web-Based Dashboard</h3>
+                <p>
+                    Monitor camera status, recognition model
+                    status and attendance statistics through
+                    a Flask web interface.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>CSV Attendance Reports</h3>
+                <p>
+                    Export recorded attendance information
+                    into CSV format for further analysis.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5 (8GB RAM recommended)</li>
+            <li>Raspberry Pi Camera Module 3</li>
+            <li>64GB microSD card</li>
+            <li>Raspberry Pi 5 compatible power supply</li>
+            <li>Camera ribbon cable compatible with Raspberry Pi 5</li>
+            <li>Monitor with HDMI connection</li>
+            <li>USB keyboard and mouse</li>
+            <li>Internet or local Wi-Fi connection</li>
+            <li>Camera mounting stand or enclosure</li>
+        </ul>
+
+        <div class="project-note">
+            Connect the Camera Module 3 to the Raspberry Pi 5
+            using the correct camera connector and compatible
+            ribbon cable. Disconnect Raspberry Pi power before
+            connecting or disconnecting the camera cable.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi OS 64-bit</li>
+            <li>Python 3</li>
+            <li>OpenCV and OpenCV Contrib Face Module</li>
+            <li>Picamera2</li>
+            <li>NumPy</li>
+            <li>Flask web framework</li>
+            <li>SQLite database</li>
+            <li>Python-dotenv</li>
+            <li>HTML, CSS and JavaScript</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for camera operations, face detection,
+            face recognition, model training, attendance
+            management, database operations and the Flask
+            web dashboard.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power on the Raspberry Pi 5 and connect
+                the Camera Module 3.
+            </li>
+
+            <li>
+                Start the Python AI Smart Attendance System.
+            </li>
+
+            <li>
+                The Picamera2 library initializes the camera
+                and captures live video frames.
+            </li>
+
+            <li>
+                OpenCV processes the camera frames and
+                detects faces using Haar Cascade.
+            </li>
+
+            <li>
+                Register a new person through the web dashboard
+                by entering their name and capturing face samples.
+            </li>
+
+            <li>
+                The face trainer processes the collected samples
+                and trains the LBPH recognition model.
+            </li>
+
+            <li>
+                The trained model compares detected faces
+                against registered face samples.
+            </li>
+
+            <li>
+                When an enrolled person is recognized,
+                the attendance manager sends the person's
+                name to the SQLite database.
+            </li>
+
+            <li>
+                The database records the person's name,
+                attendance date and attendance time.
+            </li>
+
+            <li>
+                The Flask dashboard displays live camera
+                information and attendance records.
+            </li>
+
+            <li>
+                Attendance records can be exported
+                into CSV format for further analysis.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- HARDWARE CONNECTIONS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi 5 Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Connection</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Camera Module 3</td>
+                        <td>Camera Ribbon Cable</td>
+                        <td>CAM/DISP Camera Connector</td>
+                    </tr>
+
+                    <tr>
+                        <td>Monitor</td>
+                        <td>HDMI</td>
+                        <td>Micro HDMI Port</td>
+                    </tr>
+
+                    <tr>
+                        <td>Keyboard</td>
+                        <td>USB</td>
+                        <td>USB Port</td>
+                    </tr>
+
+                    <tr>
+                        <td>Mouse</td>
+                        <td>USB</td>
+                        <td>USB Port</td>
+                    </tr>
+
+                    <tr>
+                        <td>Power Supply</td>
+                        <td>USB-C</td>
+                        <td>Raspberry Pi 5 USB-C Power Input</td>
+                    </tr>
+
+                    <tr>
+                        <td>Network</td>
+                        <td>Wi-Fi / Ethernet</td>
+                        <td>Raspberry Pi Network Interface</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The Camera Module 3 uses a dedicated camera ribbon
+            connector. It does not connect through ordinary
+            GPIO pins. Make sure the ribbon cable orientation
+            and connector type are correct.
+        </div>
+
+    </section>
+
+    <!-- FACE RECOGNITION PROCESS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AI RECOGNITION PROCESS</p>
+            <h2>Face Recognition Workflow</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Stage</th>
+                        <th>Technology</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Camera Capture</td>
+                        <td>Picamera2</td>
+                        <td>Capture live camera frames</td>
+                    </tr>
+
+                    <tr>
+                        <td>Face Detection</td>
+                        <td>Haar Cascade</td>
+                        <td>Locate faces in camera images</td>
+                    </tr>
+
+                    <tr>
+                        <td>Face Processing</td>
+                        <td>OpenCV</td>
+                        <td>Convert, crop and resize face images</td>
+                    </tr>
+
+                    <tr>
+                        <td>Model Training</td>
+                        <td>LBPH</td>
+                        <td>Train the recognition model</td>
+                    </tr>
+
+                    <tr>
+                        <td>Face Recognition</td>
+                        <td>LBPH Predictor</td>
+                        <td>Compare faces with registered samples</td>
+                    </tr>
+
+                    <tr>
+                        <td>Attendance Storage</td>
+                        <td>SQLite</td>
+                        <td>Save attendance records</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The LBPH confidence value represents the distance
+            between face patterns. A lower value indicates
+            a closer match. The configured threshold must
+            be tested and calibrated for the actual camera
+            and lighting conditions.
+        </p>
+
+    </section>
+
+    <!-- DATABASE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">DATABASE MANAGEMENT</p>
+            <h2>Attendance Database</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Person Name</h3>
+                <p>
+                    Stores the registered person's name
+                    associated with an attendance entry.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Attendance Date</h3>
+                <p>
+                    Records the date when the person
+                    was recognized.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Attendance Time</h3>
+                <p>
+                    Stores the time when attendance
+                    was successfully recorded.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Duplicate Prevention</h3>
+                <p>
+                    Uses a database uniqueness constraint
+                    to prevent multiple daily entries for
+                    the same registered person.
+                </p>
+            </article>
+
+        </div>
+
+        <div class="project-note">
+            Attendance information is stored locally in
+            storage/attendance.db using SQLite.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application, system initialization
+                    and camera recognition loop.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Camera settings, recognition threshold,
+                    database and application configuration.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>camera_module.py</h3>
+                <p>
+                    Raspberry Pi Camera Module 3 initialization
+                    and frame capture using Picamera2.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>face_detector.py</h3>
+                <p>
+                    Face detection and image preprocessing
+                    using OpenCV Haar Cascade.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>face_recognizer.py</h3>
+                <p>
+                    Load the trained LBPH model and
+                    recognize registered individuals.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>trainer.py</h3>
+                <p>
+                    Collect face samples and train
+                    the face recognition model.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>attendance_manager.py</h3>
+                <p>
+                    Manage automatic attendance recording
+                    and duplicate prevention.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>database.py</h3>
+                <p>
+                    SQLite database initialization,
+                    attendance storage and statistics.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>web/app.py</h3>
+                <p>
+                    Flask routes, dashboard authentication,
+                    camera streaming and CSV export.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>dashboard.html</h3>
+                <p>
+                    Web dashboard for camera monitoring,
+                    user registration and attendance records.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original AI Smart Attendance
+                System Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Dependencies</h3>
+                <p>requirements.txt</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/README.md"
+               download>
+                <span>📄</span>
+                <h3>Documentation</h3>
+                <p>README.md</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/.env.example"
+               download>
+                <span>📄</span>
+                <h3>Environment Configuration</h3>
+                <p>.env.example</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/camera/camera_module.py"
+               download>
+                <span>📄</span>
+                <h3>Camera Module</h3>
+                <p>camera_module.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/recognition/face_detector.py"
+               download>
+                <span>📄</span>
+                <h3>Face Detector</h3>
+                <p>face_detector.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/recognition/face_recognizer.py"
+               download>
+                <span>📄</span>
+                <h3>Face Recognizer</h3>
+                <p>face_recognizer.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/recognition/trainer.py"
+               download>
+                <span>📄</span>
+                <h3>Face Model Trainer</h3>
+                <p>trainer.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/attendance/database.py"
+               download>
+                <span>📄</span>
+                <h3>Attendance Database</h3>
+                <p>database.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/attendance/attendance_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Attendance Manager</h3>
+                <p>attendance_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/web/app.py"
+               download>
+                <span>📄</span>
+                <h3>Flask Web Application</h3>
+                <p>app.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/web/templates/dashboard.html"
+               download>
+                <span>📄</span>
+                <h3>Attendance Dashboard</h3>
+                <p>dashboard.html</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/web/static/style.css"
+               download>
+                <span>📄</span>
+                <h3>Dashboard Styles</h3>
+                <p>style.css</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/AI_SMART_ATTENDANCE_SYSTEM/web/static/script.js"
+               download>
+                <span>📄</span>
+                <h3>Dashboard JavaScript</h3>
+                <p>script.js</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Keep the source folder structure identical to the
+            Python project structure. Update the download paths
+            if your repository uses a different folder name.
+            Do not upload your private .env file or real face
+            datasets to the public repository.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>AI Smart Attendance System Demonstration</p>
+            <span>
+                Add your actual Raspberry Pi 5 hardware photograph,
+                face recognition demonstration or dashboard video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a compatible Raspberry Pi Camera Module 3
+                ribbon cable and camera connector.
+            </li>
+
+            <li>
+                Install Picamera2 and the required OpenCV
+                packages using compatible Raspberry Pi OS packages.
+            </li>
+
+            <li>
+                Verify that the installed OpenCV build includes
+                the LBPH face recognition module.
+            </li>
+
+            <li>
+                Ensure sufficient lighting and a clear camera
+                view for reliable face detection.
+            </li>
+
+            <li>
+                Adjust the LBPH confidence threshold according
+                to actual camera testing.
+            </li>
+
+            <li>
+                Obtain informed consent before collecting
+                and storing anyone's face samples.
+            </li>
+
+            <li>
+                Protect the dashboard with a strong password
+                and use it only on a trusted private network.
+            </li>
+
+            <li>
+                Face recognition does not provide liveness
+                detection. Photographs or screens may fool
+                basic LBPH recognition.
+            </li>
+
+            <li>
+                Do not rely on automated recognition alone
+                for high-stakes attendance or disciplinary decisions.
+            </li>
+
+            <li>
+                Securely manage and delete stored face images
+                and attendance information when no longer needed.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
