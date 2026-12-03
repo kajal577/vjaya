@@ -266,6 +266,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based AI gesture-controlled robotic hand with real-time finger movement reproduction.",
         page: "ai_gesture_controlled_robotic_hand.html"
     },
+    {
+        id: "ai_smart_attendance",
+        name: "AI SMART ATTENDANCE SYSTEM",
+        platform: "Raspberry Pi",
+        description: "An raspberry pi-based AI smart attendance system with real-time face recognition and attendance tracking.",
+        page: "ai_smart_attendance.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
