@@ -1,0 +1,899 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Smart Air Pollution Monitoring Network by VJaYa Robotics. A Raspberry Pi 5 environmental monitoring system using PM2.5, CO2 and GPS sensors with an interactive geographical dashboard.">
+
+    <title>Smart Air Pollution Monitoring Network | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">RASPBERRY PI IOT PROJECT</span>
+
+        <h1>Smart Air Pollution Monitoring Network</h1>
+
+        <p>
+            Build an intelligent air pollution monitoring network
+            using Raspberry Pi 5, PM2.5 sensor, CO2 sensor and GPS.
+            Monitor environmental pollution in real time, track
+            geographical locations and visualize air quality levels
+            through an interactive geographical dashboard.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Smart Air Pollution Monitoring Network uses a
+            Raspberry Pi 5 as its main processing unit. It collects
+            environmental information using multiple sensors and
+            monitors air pollution levels in the surrounding area.
+        </p>
+
+        <p>
+            The PMS5003 particulate matter sensor measures PM1.0,
+            PM2.5 and PM10 concentrations, while the MH-Z19B CO2
+            sensor measures carbon dioxide concentration in the air.
+            A GPS module provides geographical coordinates of the
+            monitoring station.
+        </p>
+
+        <p>
+            The collected sensor readings are processed using Python,
+            stored in an SQLite database and displayed through a
+            Flask-powered web dashboard. Leaflet and OpenStreetMap
+            provide geographical visualization of the monitoring
+            station.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_air_pollution_monitoring_network/line1.png"
+             alt="Smart Air Pollution Monitoring Network Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_air_pollution_monitoring_network/line2.png"
+             alt="Smart Air Pollution Monitoring Network Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_air_pollution_monitoring_network/line3.png"
+             alt="Smart Air Pollution Monitoring Network Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart_air_pollution_monitoring_network/line4.png"
+             alt="Smart Air Pollution Monitoring Network Screenshot 4">
+    </div>
+
+</div>
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>PM2.5 Monitoring</h3>
+                <p>
+                    Measure fine particulate matter concentration
+                    using the PMS5003 air quality sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>PM10 Monitoring</h3>
+                <p>
+                    Monitor larger airborne particulate matter
+                    and record environmental pollution levels.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>CO2 Measurement</h3>
+                <p>
+                    Measure carbon dioxide concentration using
+                    the MH-Z19B CO2 sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>GPS Location Tracking</h3>
+                <p>
+                    Track the geographical coordinates of
+                    the air pollution monitoring station.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Interactive Pollution Map</h3>
+                <p>
+                    Visualize the monitoring station location
+                    through an interactive geographical map.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Pollution Alerts</h3>
+                <p>
+                    Generate warning notifications when
+                    PM2.5 or CO2 levels exceed configured thresholds.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Historical Data Storage</h3>
+                <p>
+                    Store environmental sensor readings
+                    and geographical information using SQLite.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Live Monitoring Dashboard</h3>
+                <p>
+                    Display live environmental measurements,
+                    AQI estimates and monitoring statistics.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Air Quality Classification</h3>
+                <p>
+                    Calculate estimated PM2.5-based US EPA AQI
+                    and classify the measured air quality.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi 5 (4GB or 8GB recommended)</li>
+            <li>PMS5003 particulate matter sensor</li>
+            <li>MH-Z19B CO2 sensor</li>
+            <li>USB GPS receiver module</li>
+            <li>USB-to-TTL serial adapter for CO2 sensor</li>
+            <li>Suitable 5V regulated power supply</li>
+            <li>MicroSD card with Raspberry Pi OS</li>
+            <li>Jumper wires and compatible connectors</li>
+            <li>USB cables for sensor communication</li>
+            <li>Internet or local network connection</li>
+        </ul>
+
+        <div class="project-note">
+            Use suitable regulated power supplies for the sensors.
+            Raspberry Pi GPIO uses 3.3V logic and is not 5V tolerant.
+            Verify UART voltage compatibility before connecting
+            any sensor TX signal to Raspberry Pi GPIO.
+            Connect all required grounds together.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Raspberry Pi OS</li>
+            <li>Python 3.10 or newer</li>
+            <li>Flask web framework</li>
+            <li>PySerial library</li>
+            <li>pynmea2 GPS library</li>
+            <li>python-dotenv library</li>
+            <li>SQLite database</li>
+            <li>Leaflet.js geographical mapping library</li>
+            <li>OpenStreetMap map tiles</li>
+            <li>HTML, CSS and JavaScript</li>
+        </ul>
+
+        <p>
+            The Python application is organized into separate
+            modules for sensor communication, air quality analysis,
+            pollution alerts, database management and dashboard
+            functionality.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Raspberry Pi 5 and connect the
+                required environmental monitoring sensors.
+            </li>
+
+            <li>
+                Initialize the PMS5003 particulate matter
+                sensor through UART communication.
+            </li>
+
+            <li>
+                Initialize the MH-Z19B CO2 sensor using
+                its serial communication interface.
+            </li>
+
+            <li>
+                Connect the USB GPS receiver to the
+                Raspberry Pi.
+            </li>
+
+            <li>
+                The Python application collects PM1.0,
+                PM2.5 and PM10 sensor readings.
+            </li>
+
+            <li>
+                The CO2 sensor provides carbon dioxide
+                concentration measurements in ppm.
+            </li>
+
+            <li>
+                The GPS module provides the geographical
+                latitude and longitude of the monitoring station.
+            </li>
+
+            <li>
+                The air quality monitoring module calculates
+                an estimated PM2.5-based AQI and classifies
+                the air quality level.
+            </li>
+
+            <li>
+                The pollution alert module checks sensor
+                readings against configured warning thresholds.
+            </li>
+
+            <li>
+                Sensor measurements and GPS coordinates
+                are stored in the SQLite database.
+            </li>
+
+            <li>
+                The Flask application provides sensor readings
+                and statistics through dashboard API endpoints.
+            </li>
+
+            <li>
+                The geographical dashboard displays the
+                monitoring station location and environmental
+                information using Leaflet and OpenStreetMap.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Raspberry Pi Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Raspberry Pi Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>TX</td>
+                        <td>GPIO15 / UART RX (Pin 10)</td>
+                    </tr>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>RX</td>
+                        <td>GPIO14 / UART TX (Pin 8)</td>
+                    </tr>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>VCC</td>
+                        <td>Suitable regulated 5V supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>GND</td>
+                        <td>GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>MH-Z19B</td>
+                        <td>TX</td>
+                        <td>USB-to-TTL adapter RX</td>
+                    </tr>
+
+                    <tr>
+                        <td>MH-Z19B</td>
+                        <td>RX</td>
+                        <td>USB-to-TTL adapter TX</td>
+                    </tr>
+
+                    <tr>
+                        <td>MH-Z19B</td>
+                        <td>VIN / GND</td>
+                        <td>Suitable 5V supply / Common GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>USB GPS</td>
+                        <td>USB</td>
+                        <td>Raspberry Pi USB port</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The example PMS5003 configuration uses /dev/serial0
+            at 9600 baud. The MH-Z19B uses a separate USB-to-TTL
+            serial interface, and the GPS module uses another
+            serial interface. Actual device names may differ.
+            Check your module pinout and voltage specifications
+            before making connections.
+        </div>
+
+    </section>
+
+    <!-- SENSOR DATA -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">ENVIRONMENTAL MONITORING</p>
+            <h2>Sensor Measurements</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Sensor</th>
+                        <th>Measurement</th>
+                        <th>Unit</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>PM1.0</td>
+                        <td>µg/m³</td>
+                    </tr>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>PM2.5</td>
+                        <td>µg/m³</td>
+                    </tr>
+
+                    <tr>
+                        <td>PMS5003</td>
+                        <td>PM10</td>
+                        <td>µg/m³</td>
+                    </tr>
+
+                    <tr>
+                        <td>MH-Z19B</td>
+                        <td>Carbon Dioxide</td>
+                        <td>ppm</td>
+                    </tr>
+
+                    <tr>
+                        <td>GPS Module</td>
+                        <td>Latitude</td>
+                        <td>Degrees</td>
+                    </tr>
+
+                    <tr>
+                        <td>GPS Module</td>
+                        <td>Longitude</td>
+                        <td>Degrees</td>
+                    </tr>
+
+                    <tr>
+                        <td>Monitoring Module</td>
+                        <td>Estimated AQI</td>
+                        <td>AQI Index</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The sensor readings are collected at configurable
+            intervals. The current application uses a default
+            interval of 10 seconds and stores the measurements
+            with timestamps in the SQLite database.
+        </p>
+
+    </section>
+
+    <!-- AIR QUALITY CLASSIFICATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AIR QUALITY ANALYSIS</p>
+            <h2>Air Quality Classification</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Estimated US EPA AQI</th>
+                        <th>Air Quality Category</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>0 - 50</td>
+                        <td>Good</td>
+                    </tr>
+
+                    <tr>
+                        <td>51 - 100</td>
+                        <td>Moderate</td>
+                    </tr>
+
+                    <tr>
+                        <td>101 - 150</td>
+                        <td>Unhealthy for Sensitive Groups</td>
+                    </tr>
+
+                    <tr>
+                        <td>151 - 200</td>
+                        <td>Unhealthy</td>
+                    </tr>
+
+                    <tr>
+                        <td>201 - 300</td>
+                        <td>Very Unhealthy</td>
+                    </tr>
+
+                    <tr>
+                        <td>301 - 500</td>
+                        <td>Hazardous</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            This project uses an estimated US EPA PM2.5-based AQI
+            calculation. It is not an official Indian CPCB AQI
+            calculation. Official CPCB AQI reporting requires
+            the appropriate pollutant measurements and calculation
+            method.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Python Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main application, sensor initialization
+                    and monitoring process.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.py</h3>
+                <p>
+                    Sensor serial ports, baud rates,
+                    thresholds and application configuration.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensors/</h3>
+                <p>
+                    PMS5003, MH-Z19B and GPS sensor
+                    communication modules.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>monitoring/</h3>
+                <p>
+                    Air quality analysis, AQI calculation
+                    and pollution alert management.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>database/</h3>
+                <p>
+                    SQLite database initialization,
+                    sensor reading storage and statistics.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>dashboard/</h3>
+                <p>
+                    Flask application, API routes
+                    and dashboard backend.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>templates/</h3>
+                <p>
+                    HTML dashboard interface for
+                    environmental monitoring.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>static/</h3>
+                <p>
+                    Dashboard styling and interactive
+                    geographical map JavaScript.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+
+            <p>
+                Download the original Smart Air Pollution
+                Monitoring Network Python project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Application</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/config.py"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/requirements.txt"
+               download>
+                <span>📄</span>
+                <h3>Requirements</h3>
+                <p>requirements.txt</p>
+                <strong>Download File ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/sensors/pm25_sensor.py"
+               download>
+                <span>📄</span>
+                <h3>PM2.5 Sensor</h3>
+                <p>pm25_sensor.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/sensors/co2_sensor.py"
+               download>
+                <span>📄</span>
+                <h3>CO2 Sensor</h3>
+                <p>co2_sensor.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/sensors/gps_module.py"
+               download>
+                <span>📄</span>
+                <h3>GPS Module</h3>
+                <p>gps_module.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/monitoring/air_quality.py"
+               download>
+                <span>📄</span>
+                <h3>Air Quality Module</h3>
+                <p>air_quality.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/monitoring/pollution_alerts.py"
+               download>
+                <span>📄</span>
+                <h3>Pollution Alerts</h3>
+                <p>pollution_alerts.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/database/database_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Database Manager</h3>
+                <p>database_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/dashboard/app.py"
+               download>
+                <span>📄</span>
+                <h3>Dashboard Application</h3>
+                <p>app.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/dashboard/routes.py"
+               download>
+                <span>📄</span>
+                <h3>Dashboard Routes</h3>
+                <p>routes.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/SMART_AIR_POLLUTION_MONITORING_NETWORK/README.md"
+               download>
+                <span>📄</span>
+                <h3>Project Documentation</h3>
+                <p>README.md</p>
+                <strong>Download File ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Update the download href paths if your repository
+            uses a different source-folder structure.
+            The download links must point to files uploaded
+            to your GitHub repository.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Monitoring System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Smart Air Pollution Monitoring Network Demonstration</p>
+            <span>
+                Add your actual Raspberry Pi monitoring station
+                photograph or dashboard demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Verify the PMS5003 power supply and UART
+                logic-level requirements before connecting it.
+            </li>
+
+            <li>
+                Use a suitable USB-to-TTL adapter for
+                MH-Z19B serial communication.
+            </li>
+
+            <li>
+                Raspberry Pi GPIO pins operate at 3.3V
+                logic and must not receive 5V signals.
+            </li>
+
+            <li>
+                Configure separate serial interfaces
+                for the particulate matter sensor, CO2 sensor
+                and GPS module.
+            </li>
+
+            <li>
+                Check the GPS satellite fix before relying
+                on geographical monitoring data.
+            </li>
+
+            <li>
+                Keep sensor air inlets unobstructed
+                for reliable environmental measurements.
+            </li>
+
+            <li>
+                Calibrate and validate the sensors before
+                using their readings for public health decisions.
+            </li>
+
+            <li>
+                Protect the Flask dashboard with authentication
+                and HTTPS before exposing it to the internet.
+            </li>
+
+            <li>
+                The current AQI calculation uses US EPA
+                PM2.5 breakpoints and is not official CPCB AQI.
+            </li>
+
+            <li>
+                Disconnect power before changing
+                hardware connections.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
