@@ -315,6 +315,13 @@ const roboticsProjects = [
         description: "An Arduino-based quadruped walking robot with coordinated leg movements and programmable walking patterns.",
         page: "quadruped_walking_robot.html"
     },
+    {
+        id: "smart-waste-segregation",
+        name: "SMART WASTE SEGREGATION SYSTEM",
+        platform: "Arduino",
+        description: "An Arduino-based smart waste segregation system with automatic waste detection and sorting capabilities.",
+        page: "smart-waste-segregation.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
