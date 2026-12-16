@@ -287,6 +287,13 @@ const roboticsProjects = [
         description: "An Arduino-based dual axis solar tracker with automatic sun following capabilities.",
         page: "dual_axis_solar_tracker.html"
     },
+     {
+        id: "fire-fighting-robot",
+        name: "FIRE FIGHTING ROBOT",
+        platform: "Arduino",
+        description: "An Arduino-based fire fighting robot with autonomous flame detection and water spraying capabilities.",
+        page: "fire-fighting-robot.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
