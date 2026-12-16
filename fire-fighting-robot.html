@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Fire Fighting Robot by VJaYa Robotics. An Arduino-based autonomous robot using flame sensors and a water pump for fire detection and extinguishing demonstrations.">
+
+    <title>Fire Fighting Robot | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO ROBOTICS PROJECT</span>
+
+        <h1>Fire Fighting Robot</h1>
+
+        <p>
+            Build an autonomous fire detection robot using an Arduino UNO,
+            flame sensors, DC motors and a mini water pump.
+            The robot detects a flame, moves towards the detected direction
+            and activates the water pump to spray water.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            This Fire Fighting Robot uses an Arduino UNO as its
+            main controller. Flame sensors detect infrared light
+            emitted by a flame and send signals to the Arduino.
+        </p>
+
+        <p>
+            The Arduino processes the sensor signals and controls
+            the motor driver. The motor driver operates the DC motors
+            to move the robot towards the detected flame.
+        </p>
+
+        <p>
+            When the robot reaches the target, the Arduino activates
+            a mini water pump through a suitable driver circuit.
+            The pump sprays water towards the target.
+        </p>
+
+         <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/fire-fighting-robot/line1.png"
+             alt="Fire Fighting Robot Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/fire-fighting-robot/line2.png"
+             alt="Fire Fighting Robot Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/fire-fighting-robot/line3.png"
+             alt="Fire Fighting Robot Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/fire-fighting-robot/line4.png"
+             alt="Fire Fighting Robot Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Flame Detection</h3>
+                <p>
+                    Detect flames using infrared flame sensor modules.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Autonomous Movement</h3>
+                <p>
+                    Automatically move towards the detected flame
+                    using sensor feedback.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Direction Control</h3>
+                <p>
+                    Identify the flame direction using multiple
+                    flame sensors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Water Pump</h3>
+                <p>
+                    Activate the mini water pump when the
+                    programmed detection condition is met.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Motor Driver Control</h3>
+                <p>
+                    Control the DC motors using an L298N
+                    motor driver.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Autonomous Operation</h3>
+                <p>
+                    Combine sensor inputs, movement and pump
+                    control in one robotic system.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino UNO</li>
+            <li>Flame sensor modules (2 or 3)</li>
+            <li>L298N dual H-bridge motor driver</li>
+            <li>DC geared motors</li>
+            <li>Robot chassis and wheels</li>
+            <li>Mini DC water pump</li>
+            <li>Relay module or MOSFET pump driver</li>
+            <li>Water container</li>
+            <li>Water pipe and nozzle</li>
+            <li>Suitable battery pack</li>
+            <li>Jumper wires</li>
+        </ul>
+
+        <div class="project-note">
+            Never connect the water pump directly to an Arduino
+            output pin. Use a suitable driver circuit and a separate
+            power supply rated for the pump.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino UNO board package</li>
+            <li>Arduino digital input/output functions</li>
+            <li>Arduino programming language (C/C++)</li>
+        </ul>
+
+        <p>
+            The Arduino program reads flame sensor signals,
+            controls the motor driver and activates the water pump
+            through its driver circuit.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Arduino UNO, flame sensors and motor driver.
+            </li>
+
+            <li>
+                The flame sensors continuously monitor the surroundings.
+            </li>
+
+            <li>
+                When a flame is detected, the sensors send signals
+                to the Arduino.
+            </li>
+
+            <li>
+                The Arduino processes the sensor readings to
+                determine the direction of the flame.
+            </li>
+
+            <li>
+                The Arduino controls the L298N motor driver
+                to move the robot towards the detected direction.
+            </li>
+
+            <li>
+                When the robot reaches the programmed target position,
+                the Arduino activates the pump driver.
+            </li>
+
+            <li>
+                The water pump sprays water through the nozzle.
+            </li>
+
+            <li>
+                When the programmed stopping condition is met,
+                the Arduino switches off the pump.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Left Flame Sensor</td>
+                        <td>DO</td>
+                        <td>D2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Centre Flame Sensor</td>
+                        <td>DO</td>
+                        <td>D3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Flame Sensor</td>
+                        <td>DO</td>
+                        <td>D4</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN1</td>
+                        <td>D5</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN2</td>
+                        <td>D6</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN3</td>
+                        <td>D7</td>
+                    </tr>
+
+                    <tr>
+                        <td>L298N</td>
+                        <td>IN4</td>
+                        <td>D8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Pump Driver / Relay</td>
+                        <td>IN / Signal</td>
+                        <td>D9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Flame Sensors</td>
+                        <td>VCC / GND</td>
+                        <td>Suitable supply / Common GND</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            These are example pin assignments. Verify the active
+            HIGH/LOW logic of your flame sensors and pump driver.
+            The pump must have a separate suitable power supply.
+            Connect grounds appropriately according to the driver design.
+        </div>
+
+    </section>
+
+    <!-- SENSOR RESPONSES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">AUTONOMOUS CONTROL</p>
+            <h2>Example Flame Sensor Responses</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Sensor Detection</th>
+                        <th>Robot Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Left Sensor</td>
+                        <td>Turn Left</td>
+                    </tr>
+
+                    <tr>
+                        <td>Centre Sensor</td>
+                        <td>Move Forward</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Sensor</td>
+                        <td>Turn Right</td>
+                    </tr>
+
+                    <tr>
+                        <td>Flame at Target</td>
+                        <td>Activate Water Pump</td>
+                    </tr>
+
+                    <tr>
+                        <td>No Flame Detected</td>
+                        <td>Stop or Search According to Program</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            Actual sensor responses depend on the sensor module,
+            its calibration, placement and Arduino program.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Fire_Fighting_Robot.ino</h3>
+                <p>Main sketch and autonomous control logic.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>Pin assignments and configuration settings.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>flame_sensor.h / flame_sensor.cpp</h3>
+                <p>Flame sensor detection functions.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>motor.h / motor.cpp</h3>
+                <p>Motor initialization and movement functions.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>pump.h / pump.cpp</h3>
+                <p>Water pump control functions.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Fire Fighting Robot files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/Fire_Fighting_Robot.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Fire_Fighting_Robot.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/flame_sensor.h"
+               download>
+                <span>📄</span>
+                <h3>Flame Sensor Header</h3>
+                <p>flame_sensor.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/flame_sensor.cpp"
+               download>
+                <span>📄</span>
+                <h3>Flame Sensor Module</h3>
+                <p>flame_sensor.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/motor.h"
+               download>
+                <span>📄</span>
+                <h3>Motor Header</h3>
+                <p>motor.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/motor.cpp"
+               download>
+                <span>📄</span>
+                <h3>Motor Module</h3>
+                <p>motor.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/pump.h"
+               download>
+                <span>📄</span>
+                <h3>Pump Header</h3>
+                <p>pump.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/fire_fighting_robot/pump.cpp"
+               download>
+                <span>📄</span>
+                <h3>Pump Module</h3>
+                <p>pump.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Add the matching source files to the folder shown in each
+            download link. Update the href paths if your repository
+            uses a different source-folder structure.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robot Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Fire Fighting Robot Demonstration</p>
+            <span>
+                Add your actual robot photograph or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                This is an educational demonstration project,
+                not a certified fire-fighting or life-safety system.
+            </li>
+
+            <li>
+                Never use this robot to approach or extinguish
+                a real fire.
+            </li>
+
+            <li>
+                Test only in a controlled, supervised environment
+                with appropriate laboratory safety precautions.
+            </li>
+
+            <li>
+                Keep water away from the Arduino, battery,
+                motor driver and exposed electrical connections.
+            </li>
+
+            <li>
+                Use a separate power supply suitable for the
+                water pump and DC motors.
+            </li>
+
+            <li>
+                Never connect the water pump directly to an
+                Arduino output pin.
+            </li>
+
+            <li>
+                Check all connections before switching on the robot.
+            </li>
+
+            <li>
+                Disconnect the power supply before changing wiring.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
