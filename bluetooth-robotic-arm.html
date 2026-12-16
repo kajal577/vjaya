@@ -1,0 +1,661 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Bluetooth Robotic Arm by VJaYa Robotics. An Arduino-based robotic arm controlled wirelessly using an HC-05 Bluetooth module and servo motors for pick-and-place operations.">
+
+    <title>Bluetooth Robotic Arm | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO ROBOTICS PROJECT</span>
+
+        <h1>Bluetooth Robotic Arm</h1>
+
+        <p>
+            Build a wireless robotic arm using an Arduino UNO,
+            HC-05 Bluetooth module and servo motors.
+            Control the robotic arm from a Bluetooth-enabled phone
+            to perform different movements and pick-and-place operations.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Bluetooth Robotic Arm is an Arduino-based robotic
+            system designed to perform object handling and
+            pick-and-place operations wirelessly.
+        </p>
+
+        <p>
+            The HC-05 Bluetooth module receives commands from
+            an Android phone and transfers them to the Arduino UNO.
+            The Arduino processes these commands and controls
+            the connected servo motors.
+        </p>
+
+        <p>
+            Each servo motor controls a particular movement
+            of the robotic arm, such as base rotation,
+            shoulder movement, elbow movement or gripper operation.
+        </p>
+
+        <p>
+            By sending wireless commands, users can control
+            the robotic arm and move objects from one position
+            to another.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/bluetooth-robotic-arm/line1.png"
+             alt="Bluetooth Robotic Arm Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/bluetooth-robotic-arm/line2.png"
+             alt="Bluetooth Robotic Arm Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/bluetooth-robotic-arm/line3.png"
+             alt="Bluetooth Robotic Arm Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/bluetooth-robotic-arm/line4.png"
+             alt="Bluetooth Robotic Arm Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Wireless Bluetooth Control</h3>
+                <p>
+                    Control the robotic arm wirelessly
+                    using a Bluetooth-enabled Android phone.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Servo Motor Control</h3>
+                <p>
+                    Control the movement and positioning
+                    of individual servo motors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Base Rotation</h3>
+                <p>
+                    Rotate the robotic arm base
+                    to reach different working positions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Arm Movement</h3>
+                <p>
+                    Move the arm joints to raise,
+                    lower and position the robotic arm.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Gripper Operation</h3>
+                <p>
+                    Open and close the gripper
+                    to hold and release lightweight objects.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Pick-and-Place Operation</h3>
+                <p>
+                    Move objects from one location
+                    to another using coordinated arm movements.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino UNO</li>
+            <li>HC-05 Bluetooth module</li>
+            <li>Servo motors (according to robotic arm design)</li>
+            <li>Robotic arm mechanical structure</li>
+            <li>Robotic arm gripper</li>
+            <li>External regulated servo power supply</li>
+            <li>Jumper wires</li>
+            <li>Breadboard or connection board</li>
+            <li>Bluetooth-enabled Android phone</li>
+        </ul>
+
+        <div class="project-note">
+            Use a suitable external power supply for the servo motors.
+            Do not power multiple servo motors directly from the
+            Arduino 5V pin. Connect the external supply ground,
+            Arduino ground and Bluetooth module ground together.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino UNO board package</li>
+            <li>Servo library (standard Arduino library)</li>
+            <li>SoftwareSerial library (standard Arduino library)</li>
+            <li>Bluetooth terminal or robotic arm controller app</li>
+        </ul>
+
+        <p>
+            The Arduino program can be organized into separate
+            files for the main sketch, configuration,
+            servo motor control and Bluetooth communication.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Arduino UNO, HC-05 Bluetooth module
+                and servo motor power supply.
+            </li>
+
+            <li>
+                Pair the Android phone with the HC-05
+                Bluetooth module.
+            </li>
+
+            <li>
+                Open a Bluetooth controller application
+                and connect to the HC-05.
+            </li>
+
+            <li>
+                Send a movement command from the phone.
+            </li>
+
+            <li>
+                The HC-05 receives the command and transfers
+                it to the Arduino through serial communication.
+            </li>
+
+            <li>
+                The Arduino processes the received command
+                and identifies the required servo movement.
+            </li>
+
+            <li>
+                The Arduino sends the appropriate control
+                signal to the servo motor.
+            </li>
+
+            <li>
+                The servo motor rotates to the requested
+                position and moves the robotic arm joint.
+            </li>
+
+            <li>
+                Multiple servo movements allow the robotic
+                arm to perform pick-and-place operations.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>HC-05</td>
+                        <td>TXD</td>
+                        <td>D2 (Arduino RX)</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-05</td>
+                        <td>RXD</td>
+                        <td>D3 (Arduino TX through voltage divider)</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-05</td>
+                        <td>VCC</td>
+                        <td>Suitable module supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>HC-05</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor 1</td>
+                        <td>Signal</td>
+                        <td>D4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor 2</td>
+                        <td>Signal</td>
+                        <td>D5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor 3</td>
+                        <td>Signal</td>
+                        <td>D6</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor 4</td>
+                        <td>Signal</td>
+                        <td>D7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motors</td>
+                        <td>VCC</td>
+                        <td>External regulated servo supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motors</td>
+                        <td>GND</td>
+                        <td>External supply GND / Common GND</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The table shows an example four-servo configuration.
+            Change the servo signal pins according to your robotic
+            arm hardware and Arduino program. The servo motors need
+            an appropriately rated external supply. Connect all
+            grounds together. Use a voltage divider between
+            Arduino TX and HC-05 RX.
+        </div>
+
+    </section>
+
+    <!-- BLUETOOTH COMMANDS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">BLUETOOTH CONTROL</p>
+            <h2>Example Bluetooth Commands</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Command Format</th>
+                        <th>Robotic Arm Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>S1:90</td>
+                        <td>Move Servo 1 to 90 degrees</td>
+                    </tr>
+
+                    <tr>
+                        <td>S2:90</td>
+                        <td>Move Servo 2 to 90 degrees</td>
+                    </tr>
+
+                    <tr>
+                        <td>S3:90</td>
+                        <td>Move Servo 3 to 90 degrees</td>
+                    </tr>
+
+                    <tr>
+                        <td>S4:90</td>
+                        <td>Move Servo 4 to 90 degrees</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            These are example command formats for a proposed
+            Bluetooth control protocol. The Arduino firmware and
+            mobile controller must implement the same command format.
+            Servo angles should be limited to the safe mechanical
+            range of the robotic arm.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Bluetooth_Robotic_Arm.ino</h3>
+                <p>Main Arduino sketch and command handling.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>Servo pin assignments and configuration settings.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>servo_control.h / servo_control.cpp</h3>
+                <p>Servo initialization, positioning and movement functions.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>bluetooth.h / bluetooth.cpp</h3>
+                <p>Bluetooth serial communication and command reception.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+
+            <p>
+                Download the Bluetooth Robotic Arm Arduino files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/Bluetooth_Robotic_Arm.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Bluetooth_Robotic_Arm.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/servo_control.h"
+               download>
+                <span>📄</span>
+                <h3>Servo Header</h3>
+                <p>servo_control.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/servo_control.cpp"
+               download>
+                <span>📄</span>
+                <h3>Servo Module</h3>
+                <p>servo_control.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/bluetooth.h"
+               download>
+                <span>📄</span>
+                <h3>Bluetooth Header</h3>
+                <p>bluetooth.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/bluetooth_robotic_arm/bluetooth.cpp"
+               download>
+                <span>📄</span>
+                <h3>Bluetooth Module</h3>
+                <p>bluetooth.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Upload the corresponding Arduino source files
+            to the specified repository folder so that
+            the download links work correctly.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robotic Arm Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Bluetooth Robotic Arm Demonstration</p>
+            <span>
+                Add your actual robotic arm photograph
+                or pick-and-place demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a suitable voltage divider between Arduino TX
+                and HC-05 RX.
+            </li>
+
+            <li>
+                Use an external regulated power supply
+                with sufficient current for all servo motors.
+            </li>
+
+            <li>
+                Connect Arduino, servo power supply and Bluetooth
+                module grounds together.
+            </li>
+
+            <li>
+                Check the servo motor's operating voltage
+                and current requirements before connecting.
+            </li>
+
+            <li>
+                Keep servo movement within the mechanical
+                limits of the robotic arm.
+            </li>
+
+            <li>
+                Test each servo motor separately before
+                performing coordinated movements.
+            </li>
+
+            <li>
+                Avoid placing fingers near moving joints
+                and the gripper during operation.
+            </li>
+
+            <li>
+                Disconnect power before changing wiring.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
