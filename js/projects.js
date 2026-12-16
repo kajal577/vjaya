@@ -322,6 +322,13 @@ const roboticsProjects = [
         description: "An Arduino-based smart waste segregation system with automatic waste detection and sorting capabilities.",
         page: "smart-waste-segregation.html"
     },
+    {
+        id: "robotic-snake",
+        name: "ROBOTIC SNAKE",
+        platform: "Arduino",
+        description: "An Arduino-based robotic snake with bio-inspired movement and coordinated servo control.",
+        page: "robotic-snake.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
