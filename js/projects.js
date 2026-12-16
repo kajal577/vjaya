@@ -308,6 +308,13 @@ const roboticsProjects = [
         description: "An Arduino-based humanoid robot with walking movements, hand gestures, head movement and voice interaction.",
         page: "humanoid-robot.html"
     },
+    {
+        id: "quadruped_walking_robot",
+        name: "QUADRUPED WALKING ROBOT",
+        platform: "Arduino",
+        description: "An Arduino-based quadruped walking robot with coordinated leg movements and programmable walking patterns.",
+        page: "quadruped_walking_robot.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
