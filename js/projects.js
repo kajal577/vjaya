@@ -280,6 +280,13 @@ const roboticsProjects = [
         description: "An raspberry pi-based smart air pollution monitoring network with real-time parameter tracking.",
         page: "smart_air_pollution_monitoring_network.html"
     },
+    {
+        id: "dual_axis_solar_tracker",
+        name: "DUAL AXIS SOLAR TRACKER",
+        platform: "Arduino",
+        description: "An Arduino-based dual axis solar tracker with automatic sun following capabilities.",
+        page: "dual_axis_solar_tracker.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
