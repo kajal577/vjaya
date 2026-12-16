@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Dual Axis Solar Tracker by VJaYa Robotics. An Arduino UNO based solar tracking system using four LDR sensors and two servo motors to follow sunlight automatically.">
+
+    <title>Dual Axis Solar Tracker | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO IOT PROJECT</span>
+
+        <h1>Dual Axis Solar Tracker</h1>
+
+        <p>
+            Build an automatic solar tracking system using
+            an Arduino UNO, four LDR sensors and two servo motors.
+            The system automatically adjusts the solar panel's
+            horizontal and vertical positions to follow sunlight.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Dual Axis Solar Tracker is an automatic solar
+            tracking system designed to adjust the direction
+            of a solar panel according to the position of sunlight.
+        </p>
+
+        <p>
+            This project uses four LDR (Light Dependent Resistor)
+            sensors to detect the intensity of light from different
+            directions. The Arduino UNO reads the sensor values
+            and compares the light intensity.
+        </p>
+
+        <p>
+            Two servo motors control the horizontal and vertical
+            movement of the solar panel. The system continuously
+            adjusts the panel position to face the brighter direction.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/dual_axis_solar_tracker/line1.png"
+             alt="dual_axis_solar_tracker Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/dual_axis_solar_tracker/line2.png"
+             alt="dual_axis_solar_tracker Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/dual_axis_solar_tracker/line3.png"
+             alt="dual_axis_solar_tracker Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/dual_axis_solar_tracker/line4.png"
+             alt="dual_axis_solar_tracker Screenshot 4">
+    </div>
+
+</div>
+
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Automatic Sun Tracking</h3>
+                <p>
+                    Automatically detects sunlight direction
+                    and adjusts the solar panel position.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Dual Axis Movement</h3>
+                <p>
+                    Moves the solar panel horizontally
+                    and vertically using two servo motors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Four LDR Sensors</h3>
+                <p>
+                    Uses four light sensors to detect
+                    sunlight intensity from different directions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Arduino-Based Control</h3>
+                <p>
+                    Arduino UNO processes sensor readings
+                    and controls both servo motors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Continuous Tracking</h3>
+                <p>
+                    Continuously monitors light intensity
+                    and adjusts the panel position.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Renewable Energy Learning</h3>
+                <p>
+                    Demonstrates solar energy technology,
+                    automation and embedded systems.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>Arduino UNO</li>
+            <li>4 LDR (Light Dependent Resistor) sensors</li>
+            <li>4 × 10KΩ resistors for LDR voltage dividers</li>
+            <li>2 servo motors (SG90 or suitable alternatives)</li>
+            <li>Small solar panel</li>
+            <li>Solar panel mounting frame</li>
+            <li>Sensor mounting arrangement</li>
+            <li>Breadboard</li>
+            <li>Jumper wires</li>
+            <li>Regulated external 5V servo power supply</li>
+            <li>USB cable and suitable power source</li>
+
+        </ul>
+
+        <div class="project-note">
+            Select servo motors according to the weight of the
+            solar panel and mounting frame. Do not power two
+            servo motors directly from the Arduino 5V pin.
+            Use a suitable regulated external 5V supply and
+            connect its GND to Arduino GND.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino UNO board package</li>
+            <li>Servo library (standard Arduino library)</li>
+        </ul>
+
+        <p>
+            The Arduino program is organized into separate files
+            for the main sketch, configuration, LDR sensor readings
+            and solar tracking control.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Arduino UNO and connect the external
+                power supply for the servo motors.
+            </li>
+
+            <li>
+                The four LDR sensors detect light intensity
+                from four different directions.
+            </li>
+
+            <li>
+                The sensor voltage divider circuits send
+                analog signals to the Arduino UNO.
+            </li>
+
+            <li>
+                The Arduino reads all four analog sensor values.
+            </li>
+
+            <li>
+                The controller compares the left and right
+                sensor readings.
+            </li>
+
+            <li>
+                It also compares the upper and lower
+                sensor readings.
+            </li>
+
+            <li>
+                The Arduino adjusts the horizontal servo
+                according to the left-right difference.
+            </li>
+
+            <li>
+                The vertical servo adjusts the solar panel
+                according to the upper-lower difference.
+            </li>
+
+            <li>
+                This process repeats continuously so that
+                the panel can follow changing sunlight direction.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Top Left LDR</td>
+                        <td>Voltage Divider Output</td>
+                        <td>A0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Top Right LDR</td>
+                        <td>Voltage Divider Output</td>
+                        <td>A1</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bottom Left LDR</td>
+                        <td>Voltage Divider Output</td>
+                        <td>A2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bottom Right LDR</td>
+                        <td>Voltage Divider Output</td>
+                        <td>A3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Horizontal Servo</td>
+                        <td>Signal</td>
+                        <td>D9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Vertical Servo</td>
+                        <td>Signal</td>
+                        <td>D10</td>
+                    </tr>
+
+                    <tr>
+                        <td>Both Servo Motors</td>
+                        <td>VCC</td>
+                        <td>External Regulated 5V</td>
+                    </tr>
+
+                    <tr>
+                        <td>Both Servo Motors</td>
+                        <td>GND</td>
+                        <td>Common GND with Arduino</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            Each LDR must be connected through a voltage divider
+            circuit. The analog output of each divider connects
+            to its assigned Arduino analog input.
+            Servo motors require a suitable external power supply.
+            Connect all grounds together.
+        </div>
+
+    </section>
+
+    <!-- SENSOR ARRANGEMENT -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">LIGHT DETECTION</p>
+            <h2>LDR Sensor Arrangement</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Sensor Position</th>
+                        <th>Arduino Pin</th>
+                        <th>Purpose</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Top Left</td>
+                        <td>A0</td>
+                        <td>Detects upper-left light intensity</td>
+                    </tr>
+
+                    <tr>
+                        <td>Top Right</td>
+                        <td>A1</td>
+                        <td>Detects upper-right light intensity</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bottom Left</td>
+                        <td>A2</td>
+                        <td>Detects lower-left light intensity</td>
+                    </tr>
+
+                    <tr>
+                        <td>Bottom Right</td>
+                        <td>A3</td>
+                        <td>Detects lower-right light intensity</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            Arrange the four LDR sensors in four separate
+            directions with a small divider between them.
+            This helps each sensor detect light from its
+            corresponding direction.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Dual_Axis_Solar_Tracker.ino</h3>
+                <p>
+                    Main sketch and solar tracking operation.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>
+                    Pin assignments and tracking settings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensors.h / sensors.cpp</h3>
+                <p>
+                    LDR sensor initialization and light readings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>tracker.h / tracker.cpp</h3>
+                <p>
+                    Servo control and dual-axis tracking functions.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the Arduino Dual Axis Solar Tracker files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/Dual_Axis_Solar_Tracker.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Dual_Axis_Solar_Tracker.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/sensors.h"
+               download>
+                <span>📄</span>
+                <h3>Sensor Header</h3>
+                <p>sensors.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/sensors.cpp"
+               download>
+                <span>📄</span>
+                <h3>Sensor Module</h3>
+                <p>sensors.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/tracker.h"
+               download>
+                <span>📄</span>
+                <h3>Tracker Header</h3>
+                <p>tracker.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/dual_axis_solar_tracker/tracker.cpp"
+               download>
+                <span>📄</span>
+                <h3>Tracker Module</h3>
+                <p>tracker.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Make sure the source files are uploaded to the
+            source/dual_axis_solar_tracker/ folder in your
+            repository. The download links will work after
+            those files are added.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Solar Tracker Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Dual Axis Solar Tracker Demonstration</p>
+            <span>
+                Add your actual solar tracker photograph
+                or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a suitable regulated 5V external power supply
+                for the servo motors.
+            </li>
+
+            <li>
+                Connect the external servo power supply GND
+                to Arduino GND.
+            </li>
+
+            <li>
+                Do not exceed the operating voltage of the
+                Arduino analog input pins.
+            </li>
+
+            <li>
+                Check the servo motor torque and current
+                requirements before mounting the solar panel.
+            </li>
+
+            <li>
+                Calibrate the LDR sensor readings and tracking
+                tolerance according to the lighting conditions.
+            </li>
+
+            <li>
+                Make sure the solar panel mounting frame
+                moves freely without obstruction.
+            </li>
+
+            <li>
+                Keep fingers and wires away from moving
+                mechanical parts.
+            </li>
+
+            <li>
+                Disconnect power before changing any wiring.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
