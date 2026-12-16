@@ -1,0 +1,717 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Robotic Snake by VJaYa Robotics. Build a bio-inspired Arduino robotic snake using multiple servo motors and coordinated wave-like movements.">
+
+    <title>Robotic Snake | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO ROBOTICS PROJECT</span>
+
+        <h1>Robotic Snake</h1>
+
+        <p>
+            Build a bio-inspired robotic snake using an Arduino
+            controller and multiple servo motors. The robot
+            reproduces natural snake-like movements through
+            coordinated servo rotation and wave-based motion.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Robotic Snake is a bio-inspired robot designed
+            to imitate the movement of a real snake. It consists
+            of multiple connected body segments controlled by
+            individual servo motors.
+        </p>
+
+        <p>
+            An Arduino Mega acts as the main controller and
+            generates coordinated movement signals for the
+            servo motors. Each servo changes the angle of its
+            body segment to produce a smooth wave-like movement.
+        </p>
+
+        <p>
+            By adjusting the servo angles, movement amplitude,
+            phase difference and speed, the robot can perform
+            different serpentine movement patterns.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/robotic-snake/line1.png"
+             alt="Robotic Snake Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/robotic-snake/line2.png"
+             alt="Robotic Snake Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/robotic-snake/line3.png"
+             alt="Robotic Snake Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/robotic-snake/line4.png"
+             alt="Robotic Snake Screenshot 4">
+    </div>
+
+</div>
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Snake-Like Movement</h3>
+                <p>
+                    Reproduces natural serpentine movement
+                    using coordinated body segment rotation.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Multi-Servo Control</h3>
+                <p>
+                    Controls multiple servo motors through
+                    an Arduino microcontroller.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Wave Motion Generation</h3>
+                <p>
+                    Creates travelling wave patterns using
+                    different servo angles and phase offsets.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Adjustable Movement</h3>
+                <p>
+                    Modify movement speed, amplitude and
+                    servo positions through programming.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Articulated Body Design</h3>
+                <p>
+                    Uses connected mechanical segments
+                    to provide flexible body movement.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Bio-Inspired Robotics</h3>
+                <p>
+                    Demonstrates robotic locomotion inspired
+                    by the movement of living organisms.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino Mega 2560</li>
+            <li>10–12 Servo Motors (depending on body design)</li>
+            <li>Servo motor brackets and mounting hardware</li>
+            <li>3D-printed robotic snake body segments</li>
+            <li>PCA9685 16-channel servo driver (optional)</li>
+            <li>External regulated servo power supply</li>
+            <li>Battery pack</li>
+            <li>Jumper wires and connectors</li>
+            <li>Mechanical fasteners and screws</li>
+            <li>USB cable for Arduino programming</li>
+        </ul>
+
+        <div class="project-note">
+            Use a separate regulated power supply for the servo
+            motors. Do not power multiple servos directly from
+            the Arduino 5V pin. Connect the external power supply
+            ground and Arduino ground together.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino Mega 2560 board package</li>
+            <li>Servo library (standard Arduino library)</li>
+            <li>Adafruit PWM Servo Driver library (if using PCA9685)</li>
+            <li>USB cable for uploading the program</li>
+        </ul>
+
+        <p>
+            The Arduino program is organized into separate files
+            for the main sketch, servo configuration, snake
+            movement generation and servo control.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Assemble the robotic snake body using
+                connected mechanical segments.
+            </li>
+
+            <li>
+                Install the servo motors between the
+                individual body segments.
+            </li>
+
+            <li>
+                Connect the servo motors to the Arduino
+                Mega or a compatible servo driver.
+            </li>
+
+            <li>
+                Connect the external regulated servo
+                power supply and common ground.
+            </li>
+
+            <li>
+                Upload the robotic snake program
+                using the Arduino IDE.
+            </li>
+
+            <li>
+                The Arduino initializes the servo motors
+                and moves them to their starting positions.
+            </li>
+
+            <li>
+                The controller calculates the target angle
+                for each servo using a wave-based movement pattern.
+            </li>
+
+            <li>
+                Each servo rotates its corresponding
+                body segment according to the calculated angle.
+            </li>
+
+            <li>
+                Sequential servo movements generate
+                a travelling wave along the robotic body.
+            </li>
+
+            <li>
+                The coordinated body movement produces
+                snake-like locomotion.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Servo 1</td>
+                        <td>Signal</td>
+                        <td>D2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 2</td>
+                        <td>Signal</td>
+                        <td>D3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 3</td>
+                        <td>Signal</td>
+                        <td>D4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 4</td>
+                        <td>Signal</td>
+                        <td>D5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 5</td>
+                        <td>Signal</td>
+                        <td>D6</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 6</td>
+                        <td>Signal</td>
+                        <td>D7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 7</td>
+                        <td>Signal</td>
+                        <td>D8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 8</td>
+                        <td>Signal</td>
+                        <td>D9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 9</td>
+                        <td>Signal</td>
+                        <td>D10</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 10</td>
+                        <td>Signal</td>
+                        <td>D11</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 11</td>
+                        <td>Signal</td>
+                        <td>D12</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo 12</td>
+                        <td>Signal</td>
+                        <td>D13</td>
+                    </tr>
+
+                    <tr>
+                        <td>All Servos</td>
+                        <td>VCC</td>
+                        <td>External regulated servo supply (+)</td>
+                    </tr>
+
+                    <tr>
+                        <td>All Servos</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            This is an example pin mapping for 12 servos
+            connected directly to an Arduino Mega.
+            Use an appropriately rated external servo power supply.
+            For a PCA9685 driver, use its dedicated signal,
+            VCC, V+ and GND connections according to the
+            manufacturer's documentation. Never connect the
+            servo power rail directly to the Arduino 5V output.
+        </div>
+
+    </section>
+
+    <!-- MOVEMENT PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">ROBOTIC MOVEMENT</p>
+            <h2>Snake Movement Control</h2>
+        </div>
+
+        <p>
+            The robotic snake uses a travelling wave to
+            coordinate the movement of its body segments.
+            Each servo receives a different target angle
+            depending on its position along the body.
+        </p>
+
+        <p>
+            A basic mathematical model for the servo movement is:
+        </p>
+
+        <div class="project-note">
+            Target Angle = Center Angle + Amplitude × sin(ωt + iφ)
+        </div>
+
+        <p>
+            Where:
+        </p>
+
+        <ul class="project-list">
+            <li>Center Angle: Neutral position of the servo.</li>
+            <li>Amplitude: Maximum angular movement.</li>
+            <li>ω: Angular movement frequency.</li>
+            <li>t: Time.</li>
+            <li>i: Servo segment number.</li>
+            <li>φ: Phase difference between adjacent segments.</li>
+        </ul>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Movement Parameter</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>Center Angle</td>
+                        <td>Neutral servo position</td>
+                    </tr>
+
+                    <tr>
+                        <td>Amplitude</td>
+                        <td>Controls the amount of body bending</td>
+                    </tr>
+
+                    <tr>
+                        <td>Frequency</td>
+                        <td>Controls the movement speed</td>
+                    </tr>
+
+                    <tr>
+                        <td>Phase Difference</td>
+                        <td>Creates sequential wave movement</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            Servo angles and movement parameters must be calibrated
+            according to the mechanical design and linkage geometry.
+            A wave pattern alone does not guarantee forward movement;
+            the body and contact surfaces must provide suitable traction.
+        </div>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Robotic_Snake.ino</h3>
+                <p>Main sketch and movement initialization.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>Servo pin assignments and movement parameters.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>servo_control.h / servo_control.cpp</h3>
+                <p>Servo initialization and angular position control.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>snake_movement.h / snake_movement.cpp</h3>
+                <p>Wave generation and coordinated snake movement.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the complete Arduino Robotic Snake files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/robotic_snake/Robotic_Snake.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Robotic_Snake.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/robotic_snake/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/robotic_snake/servo_control.h"
+               download>
+                <span>📄</span>
+                <h3>Servo Control Header</h3>
+                <p>servo_control.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/robotic_snake/servo_control.cpp"
+               download>
+                <span>📄</span>
+                <h3>Servo Control Module</h3>
+                <p>servo_control.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/robotic_snake/snake_movement.h"
+               download>
+                <span>📄</span>
+                <h3>Movement Header</h3>
+                <p>snake_movement.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/robotic_snake/snake_movement.cpp"
+               download>
+                <span>📄</span>
+                <h3>Movement Module</h3>
+                <p>snake_movement.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Update the download href paths if your repository
+            uses a different source-folder structure.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Robot Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Robotic Snake Demonstration</p>
+            <span>
+                Add your actual robotic snake photograph
+                or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use a suitable external regulated power supply
+                for the servo motors.
+            </li>
+
+            <li>
+                Never power multiple high-current servos
+                directly from the Arduino 5V pin.
+            </li>
+
+            <li>
+                Connect Arduino and servo power supply
+                grounds together.
+            </li>
+
+            <li>
+                Verify the operating voltage and current
+                requirements of every servo motor.
+            </li>
+
+            <li>
+                Calibrate servo angles before attaching
+                the mechanical linkages.
+            </li>
+
+            <li>
+                Avoid forcing the servo motors beyond
+                their mechanical movement limits.
+            </li>
+
+            <li>
+                Secure all mechanical joints and body
+                segments before testing.
+            </li>
+
+            <li>
+                Keep fingers away from moving linkages
+                during operation.
+            </li>
+
+            <li>
+                Disconnect power before changing
+                electrical connections.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
