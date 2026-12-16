@@ -301,6 +301,13 @@ const roboticsProjects = [
         description: "An Arduino-based Bluetooth-controlled robotic arm with real-time movement control.",
         page: "bluetooth-robotic-arm.html"
     },
+    {
+        id: "humanoid-robot",
+        name: "HUMANOID ROBOT",
+        platform: "Arduino",
+        description: "An Arduino-based humanoid robot with walking movements, hand gestures, head movement and voice interaction.",
+        page: "humanoid-robot.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
