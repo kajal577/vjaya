@@ -294,6 +294,13 @@ const roboticsProjects = [
         description: "An Arduino-based fire fighting robot with autonomous flame detection and water spraying capabilities.",
         page: "fire-fighting-robot.html"
     },
+     {
+        id: "bluetooth-robotic-arm",
+        name: "BLUETOOTH ROBOTIC ARM",
+        platform: "Arduino",
+        description: "An Arduino-based Bluetooth-controlled robotic arm with real-time movement control.",
+        page: "bluetooth-robotic-arm.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
