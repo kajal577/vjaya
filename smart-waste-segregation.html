@@ -1,0 +1,683 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Smart Waste Segregation System by VJaYa Robotics. An Arduino UNO based automatic waste sorting system using moisture, metal and IR sensors with a servo motor mechanism.">
+
+    <title>Smart Waste Segregation System | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO AUTOMATION PROJECT</span>
+
+        <h1>Smart Waste Segregation System</h1>
+
+        <p>
+            Build an automatic waste segregation system using
+            Arduino UNO, moisture sensor, metal detection sensor,
+            IR sensor and servo motor.
+            Identify and separate wet, dry and metallic waste
+            into different collection bins automatically.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Smart Waste Segregation System is an automated
+            waste management project that identifies and separates
+            different types of waste using electronic sensors
+            and a mechanical sorting mechanism.
+        </p>
+
+        <p>
+            An Arduino UNO acts as the main controller.
+            An IR sensor detects the presence of waste,
+            a moisture sensor identifies wet waste,
+            and a metal detection sensor detects metallic objects.
+        </p>
+
+        <p>
+            Based on the sensor readings, the Arduino controls
+            a servo motor-operated sorting gate.
+            The gate directs the waste into the appropriate
+            collection bin for wet, dry or metallic waste.
+        </p>
+
+        <p>
+            The project demonstrates automation, sensor integration,
+            environmental technology and practical waste management.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart-waste-segregation/line1.png"
+             alt="smart-waste-segregation Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart-waste-segregation/line2.png"
+             alt="smart-waste-segregation Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart-waste-segregation/line3.png"
+             alt="smart-waste-segregation Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/smart-waste-segregation/line4.png"
+             alt="smart-waste-segregation Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Automatic Waste Detection</h3>
+                <p>
+                    Detect incoming waste using an IR sensor
+                    without requiring manual input.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Wet Waste Detection</h3>
+                <p>
+                    Identify wet waste using a moisture
+                    detection sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Metal Detection</h3>
+                <p>
+                    Detect metallic waste using an
+                    inductive proximity sensor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Dry Waste Identification</h3>
+                <p>
+                    Classify non-metallic waste that does
+                    not trigger the wet waste detection.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Automatic Sorting</h3>
+                <p>
+                    Use a servo motor-operated gate to
+                    direct waste into separate bins.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Smart Waste Management</h3>
+                <p>
+                    Demonstrate automated waste handling
+                    and environmentally responsible technology.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino UNO</li>
+            <li>Moisture sensor</li>
+            <li>Inductive proximity metal detection sensor</li>
+            <li>IR obstacle detection sensor</li>
+            <li>Servo motor (SG90 or suitable alternative)</li>
+            <li>DC geared motor (optional, for conveyor belt)</li>
+            <li>L298N motor driver (optional, for conveyor motor)</li>
+            <li>Conveyor belt (optional)</li>
+            <li>Three waste collection bins</li>
+            <li>Power supply</li>
+            <li>Jumper wires</li>
+            <li>Robotics project base or frame</li>
+        </ul>
+
+        <div class="project-note">
+            Sensor output levels and power requirements vary
+            between modules. Verify the sensor specifications
+            before connecting them to the Arduino.
+            Do not connect a high-current motor or industrial
+            proximity sensor directly to an Arduino pin.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino UNO board package</li>
+            <li>Servo library (standard Arduino library)</li>
+            <li>Arduino digital and analog input functions</li>
+        </ul>
+
+        <p>
+            The Arduino program is organized into separate files
+            for the main sketch, configuration, sensor detection
+            and sorting mechanism.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Power the Arduino UNO and all the connected
+                sensor modules.
+            </li>
+
+            <li>
+                Place waste into the input section of the
+                segregation system.
+            </li>
+
+            <li>
+                The IR sensor detects the presence of
+                incoming waste.
+            </li>
+
+            <li>
+                The metal detection sensor checks whether
+                the waste contains metallic material.
+            </li>
+
+            <li>
+                If metal is detected, the Arduino identifies
+                the object as metallic waste.
+            </li>
+
+            <li>
+                If metal is not detected, the moisture sensor
+                checks the waste for moisture.
+            </li>
+
+            <li>
+                Based on the moisture reading, the Arduino
+                classifies the waste as wet or dry.
+            </li>
+
+            <li>
+                The Arduino processes the sensor readings
+                and selects the appropriate sorting direction.
+            </li>
+
+            <li>
+                The servo motor moves the sorting gate
+                towards the selected collection bin.
+            </li>
+
+            <li>
+                The waste falls into its designated bin
+                and the mechanism returns to its initial position.
+            </li>
+
+        </ol>
+
+        <div class="project-note">
+            The actual sorting accuracy depends on sensor
+            calibration, waste contact and the mechanical design.
+            Moisture sensors identify moisture, not every type
+            of organic material. Mixed or ambiguous waste may
+            require additional classification methods.
+        </div>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>IR Sensor</td>
+                        <td>OUT</td>
+                        <td>D2</td>
+                    </tr>
+
+                    <tr>
+                        <td>Metal Detection Sensor</td>
+                        <td>Digital OUT</td>
+                        <td>D3 (through suitable interface)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Moisture Sensor</td>
+                        <td>Analog OUT</td>
+                        <td>A0</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor</td>
+                        <td>Signal</td>
+                        <td>D9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor</td>
+                        <td>VCC</td>
+                        <td>Suitable 5V supply</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motor</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>IR Sensor</td>
+                        <td>VCC / GND</td>
+                        <td>Suitable supply / GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>Moisture Sensor</td>
+                        <td>VCC / GND</td>
+                        <td>Suitable supply / GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>Metal Sensor</td>
+                        <td>VCC / GND</td>
+                        <td>According to sensor specifications</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            The above pin mapping is an example for compatible
+            low-voltage sensor modules.
+
+            Many inductive proximity sensors operate at 6–36V
+            and may have NPN, PNP or industrial outputs.
+            Use a suitable interface or signal conditioning circuit
+            before connecting their outputs to Arduino pins.
+
+            Power the servo from a suitable external regulated
+            supply if required and connect its ground to Arduino GND.
+        </div>
+
+    </section>
+
+    <!-- WASTE CLASSIFICATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WASTE IDENTIFICATION</p>
+            <h2>Waste Classification System</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Waste Type</th>
+                        <th>Detection Method</th>
+                        <th>Sorting Destination</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Metallic Waste</td>
+                        <td>Metal Detection Sensor</td>
+                        <td>Metal Waste Bin</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wet Waste</td>
+                        <td>Moisture Sensor</td>
+                        <td>Wet Waste Bin</td>
+                    </tr>
+
+                    <tr>
+                        <td>Dry Waste</td>
+                        <td>No Metal Detection and Low Moisture</td>
+                        <td>Dry Waste Bin</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            The classification sequence gives priority to
+            metallic waste detection, followed by moisture
+            measurement for non-metallic waste.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Smart_Waste_Segregation.ino</h3>
+                <p>Main sketch and system operation.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>Sensor pin assignments and sorting settings.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensors.h / sensors.cpp</h3>
+                <p>Sensor initialization and waste detection functions.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sorting.h / sorting.cpp</h3>
+                <p>Servo motor control and waste sorting mechanism.</p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Smart Waste Segregation
+                System Arduino files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/Smart_Waste_Segregation.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Smart_Waste_Segregation.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/sensors.h"
+               download>
+                <span>📄</span>
+                <h3>Sensor Header</h3>
+                <p>sensors.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/sensors.cpp"
+               download>
+                <span>📄</span>
+                <h3>Sensor Module</h3>
+                <p>sensors.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/sorting.h"
+               download>
+                <span>📄</span>
+                <h3>Sorting Header</h3>
+                <p>sorting.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/smart_waste_segregation/sorting.cpp"
+               download>
+                <span>📄</span>
+                <h3>Sorting Module</h3>
+                <p>sorting.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Update the download href paths if your repository
+            uses a different source-folder structure.
+            Upload the corresponding source files before
+            publishing the download links.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the System Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Smart Waste Segregation System Demonstration</p>
+            <span>
+                Add your actual waste segregation project
+                photograph or demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Calibrate the moisture sensor according to
+                the type of waste being tested.
+            </li>
+
+            <li>
+                Verify the output voltage and interface
+                requirements of the metal detection sensor
+                before connecting it to the Arduino.
+            </li>
+
+            <li>
+                Do not connect high-voltage or industrial
+                sensor outputs directly to Arduino pins.
+            </li>
+
+            <li>
+                Use an appropriate external power supply
+                for the servo motor when necessary.
+            </li>
+
+            <li>
+                Connect the Arduino, sensor interface
+                and servo power supply grounds together.
+            </li>
+
+            <li>
+                Keep the sorting mechanism free from
+                obstructions during operation.
+            </li>
+
+            <li>
+                Avoid direct contact between electronic
+                components and wet waste.
+            </li>
+
+            <li>
+                Disconnect the power supply before
+                changing hardware connections.
+            </li>
+
+            <li>
+                Test the sorting mechanism using sample
+                waste materials before regular operation.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
