@@ -1,0 +1,778 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Humanoid Robot by VJaYa Robotics. Build an Arduino-powered humanoid robot with walking movements, hand gestures, head movement and voice interaction.">
+
+    <title>Humanoid Robot | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">ARDUINO HUMANOID ROBOTICS PROJECT</span>
+
+        <h1>Humanoid Robot</h1>
+
+        <p>
+            Build an interactive humanoid robot using an Arduino
+            controller, servo motors and a voice recognition system.
+            Program the robot to perform basic walking movements,
+            hand gestures, head rotation and predefined voice commands.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Humanoid Robot is an educational robotics project
+            designed to imitate basic human movements and
+            interactive behaviours. It uses an Arduino board
+            as its main controller to coordinate multiple
+            servo motors.
+        </p>
+
+        <p>
+            Servo motors are used to control the robot's legs,
+            arms, head and body movements. By controlling
+            individual servo positions, the robot can perform
+            different gestures such as waving, greeting,
+            raising its hands and turning its head.
+        </p>
+
+        <p>
+            A voice recognition module can receive predefined
+            voice commands and send them to the Arduino.
+            The Arduino processes the commands and performs
+            the corresponding robotic movements.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/humanoid-robot/line1.png"
+             alt="Humanoid Robot Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/humanoid-robot/line2.png"
+             alt="Humanoid Robot Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/humanoid-robot/line3.png"
+             alt="Humanoid Robot Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/humanoid-robot/line4.png"
+             alt="Humanoid Robot Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Walking Movement</h3>
+                <p>
+                    Program the robot to perform basic
+                    forward and backward walking movements
+                    using coordinated servo motors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Hand Gestures</h3>
+                <p>
+                    Perform different gestures such as
+                    waving, greeting and raising both hands.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Head Movement</h3>
+                <p>
+                    Rotate the robot's head left and right
+                    using a servo motor.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Voice Interaction</h3>
+                <p>
+                    Receive predefined voice commands
+                    through a compatible voice recognition
+                    module.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Interactive Actions</h3>
+                <p>
+                    Execute programmed movements based
+                    on received commands.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Programmable Movements</h3>
+                <p>
+                    Create customized movement sequences
+                    by changing servo angles and timing.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino UNO or Arduino Mega</li>
+            <li>Servo motors (8–12 depending on robot design)</li>
+            <li>Voice recognition module (VC-02 or compatible module)</li>
+            <li>Humanoid robot frame or 3D-printed body</li>
+            <li>Servo motor mounting brackets</li>
+            <li>External regulated 5V servo power supply</li>
+            <li>Battery pack suitable for the robot</li>
+            <li>Jumper wires</li>
+            <li>Breadboard or suitable power distribution board</li>
+            <li>USB cable for Arduino programming</li>
+        </ul>
+
+        <div class="project-note">
+            Servo motors require a suitable external power supply.
+            Do not power multiple servos directly from the Arduino
+            5V pin. Connect the servo power supply ground and
+            Arduino ground together. Check the current and voltage
+            requirements of your selected servo motors.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>Arduino UNO or Mega board package</li>
+            <li>Servo library (standard Arduino library)</li>
+            <li>Voice recognition module configuration software</li>
+            <li>Arduino C++ programming language</li>
+        </ul>
+
+        <p>
+            The Arduino program is organized into separate files
+            for the main sketch, configuration, servo control,
+            walking movements, gestures and voice command handling.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Connect the servo motors to their assigned
+                Arduino control pins.
+            </li>
+
+            <li>
+                Connect the external servo power supply
+                and establish a common ground with Arduino.
+            </li>
+
+            <li>
+                Connect the voice recognition module
+                to the Arduino using the appropriate
+                communication interface.
+            </li>
+
+            <li>
+                Power on the Arduino and the servo
+                power supply.
+            </li>
+
+            <li>
+                The voice recognition module receives
+                a predefined voice command.
+            </li>
+
+            <li>
+                The module sends the corresponding
+                command to the Arduino.
+            </li>
+
+            <li>
+                The Arduino identifies the command
+                and selects the programmed movement.
+            </li>
+
+            <li>
+                The servo motors move to their
+                programmed positions.
+            </li>
+
+            <li>
+                The robot performs walking movements,
+                hand gestures or head rotation.
+            </li>
+
+            <li>
+                The robot returns to its default
+                position when the programmed action ends.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Arduino Pin Connections</h2>
+        </div>
+
+        <p>
+            The following is an example pin allocation
+            for an Arduino UNO-based humanoid robot.
+            The actual pin mapping depends on the
+            number of servos and voice module interface.
+        </p>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>Arduino Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Left Hip Servo</td>
+                        <td>Signal</td>
+                        <td>D3</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Hip Servo</td>
+                        <td>Signal</td>
+                        <td>D4</td>
+                    </tr>
+
+                    <tr>
+                        <td>Left Leg Servo</td>
+                        <td>Signal</td>
+                        <td>D5</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Leg Servo</td>
+                        <td>Signal</td>
+                        <td>D6</td>
+                    </tr>
+
+                    <tr>
+                        <td>Left Arm Servo</td>
+                        <td>Signal</td>
+                        <td>D7</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Arm Servo</td>
+                        <td>Signal</td>
+                        <td>D8</td>
+                    </tr>
+
+                    <tr>
+                        <td>Head Servo</td>
+                        <td>Signal</td>
+                        <td>D9</td>
+                    </tr>
+
+                    <tr>
+                        <td>Left Elbow Servo</td>
+                        <td>Signal</td>
+                        <td>D10</td>
+                    </tr>
+
+                    <tr>
+                        <td>Right Elbow Servo</td>
+                        <td>Signal</td>
+                        <td>D11</td>
+                    </tr>
+
+                    <tr>
+                        <td>VC-02</td>
+                        <td>TX</td>
+                        <td>D2 (Arduino RX)</td>
+                    </tr>
+
+                    <tr>
+                        <td>VC-02</td>
+                        <td>RX</td>
+                        <td>D12 (Arduino TX)</td>
+                    </tr>
+
+                    <tr>
+                        <td>Servo Motors</td>
+                        <td>VCC / GND</td>
+                        <td>External regulated supply / Common GND</td>
+                    </tr>
+
+                    <tr>
+                        <td>Voice Module</td>
+                        <td>VCC / GND</td>
+                        <td>According to module specifications</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            This pin mapping is an example for a compatible
+            serial voice module. Verify the VC-02 interface,
+            voltage levels and firmware configuration before
+            connecting it. The servo signal pins are not
+            dedicated hardware PWM pins; the Arduino Servo
+            library can control servos using these digital pins.
+            Use a separate suitable power supply for the servos.
+        </div>
+
+    </section>
+
+    <!-- VOICE COMMANDS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">VOICE CONTROL</p>
+            <h2>Example Voice Commands</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Voice Command</th>
+                        <th>Robot Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Walk</td>
+                        <td>Perform walking movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Stop</td>
+                        <td>Stop the current movement</td>
+                    </tr>
+
+                    <tr>
+                        <td>Wave</td>
+                        <td>Raise and wave one hand</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hello</td>
+                        <td>Perform greeting gesture</td>
+                    </tr>
+
+                    <tr>
+                        <td>Hands Up</td>
+                        <td>Raise both arms</td>
+                    </tr>
+
+                    <tr>
+                        <td>Look Left</td>
+                        <td>Rotate head towards the left</td>
+                    </tr>
+
+                    <tr>
+                        <td>Look Right</td>
+                        <td>Rotate head towards the right</td>
+                    </tr>
+
+                    <tr>
+                        <td>Home</td>
+                        <td>Return to default servo positions</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            These are example commands and actions.
+            Configure the corresponding command identifiers
+            in the voice recognition module and Arduino
+            firmware before using them.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Arduino Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Humanoid_Robot.ino</h3>
+                <p>
+                    Main Arduino sketch and command handling.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>config.h</h3>
+                <p>
+                    Servo pin assignments and configuration settings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>servo_control.h / servo_control.cpp</h3>
+                <p>
+                    Servo initialization and position control.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>walking.h / walking.cpp</h3>
+                <p>
+                    Walking movement sequences and leg coordination.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>gestures.h / gestures.cpp</h3>
+                <p>
+                    Greeting, waving and hand gesture functions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>voice_control.h / voice_control.cpp</h3>
+                <p>
+                    Voice command reception and processing.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Humanoid Robot Arduino files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/Humanoid_Robot.ino"
+               download>
+                <span>📄</span>
+                <h3>Main Arduino Sketch</h3>
+                <p>Humanoid_Robot.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/servo_control.h"
+               download>
+                <span>📄</span>
+                <h3>Servo Header</h3>
+                <p>servo_control.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/servo_control.cpp"
+               download>
+                <span>📄</span>
+                <h3>Servo Module</h3>
+                <p>servo_control.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/walking.h"
+               download>
+                <span>📄</span>
+                <h3>Walking Header</h3>
+                <p>walking.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/walking.cpp"
+               download>
+                <span>📄</span>
+                <h3>Walking Module</h3>
+                <p>walking.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/gestures.h"
+               download>
+                <span>📄</span>
+                <h3>Gestures Header</h3>
+                <p>gestures.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/gestures.cpp"
+               download>
+                <span>📄</span>
+                <h3>Gestures Module</h3>
+                <p>gestures.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/voice_control.h"
+               download>
+                <span>📄</span>
+                <h3>Voice Header</h3>
+                <p>voice_control.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/humanoid_robot/voice_control.cpp"
+               download>
+                <span>📄</span>
+                <h3>Voice Module</h3>
+                <p>voice_control.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            Upload the corresponding source files to the
+            specified repository folder before publishing
+            these download links.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Humanoid Robot Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Humanoid Robot Demonstration</p>
+            <span>
+                Add your actual humanoid robot photograph
+                or walking and voice interaction demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Use an external regulated power supply
+                suitable for the total servo motor current.
+            </li>
+
+            <li>
+                Do not power multiple servo motors directly
+                from the Arduino 5V output.
+            </li>
+
+            <li>
+                Connect the Arduino ground and external
+                servo power supply ground together.
+            </li>
+
+            <li>
+                Check the servo motor angle limits before
+                programming movement sequences.
+            </li>
+
+            <li>
+                Secure all servo motors properly to the
+                humanoid robot frame.
+            </li>
+
+            <li>
+                Test individual servo movements before
+                attempting complete walking sequences.
+            </li>
+
+            <li>
+                Keep the robot supported during initial
+                walking tests to prevent it from falling.
+            </li>
+
+            <li>
+                Verify the voice module's voltage levels
+                and communication protocol before wiring.
+            </li>
+
+            <li>
+                Disconnect power before changing hardware
+                connections.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
