@@ -329,6 +329,13 @@ const roboticsProjects = [
         description: "An Arduino-based robotic snake with bio-inspired movement and coordinated servo control.",
         page: "robotic-snake.html"
     },
+    {
+        id: "obstacle_avoiding_drone",
+        name: "OBSTACLE AVOIDING DRONE",
+        platform: "raspberry pi",
+        description: "A Raspberry Pi-based obstacle avoiding drone with autonomous navigation capabilities.",
+        page: "obstacle_avoiding_drone.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
