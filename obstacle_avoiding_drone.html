@@ -1,0 +1,710 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Obstacle-Avoiding Drone by VJaYa Robotics. Build an autonomous drone using a Pixhawk flight controller and LiDAR sensors for obstacle detection and autonomous navigation.">
+
+    <title>Obstacle-Avoiding Drone | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+
+    <section class="project-detail-hero">
+
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+
+        <span class="project-tag">AUTONOMOUS DRONE PROJECT</span>
+
+        <h1>Obstacle-Avoiding Drone</h1>
+
+        <p>
+            Build an autonomous flying drone using a flight controller
+            and distance sensors. Detect obstacles in the flight path
+            and use autonomous navigation techniques to avoid collisions
+            while moving through an environment.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+
+    <section class="project-content-section" id="project-overview">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The Obstacle-Avoiding Drone is an autonomous aerial
+            robotics project designed to detect nearby obstacles
+            and adjust its flight path to avoid collisions.
+        </p>
+
+        <p>
+            A flight controller such as Pixhawk manages the drone's
+            flight stabilization, motor control and navigation.
+            LiDAR or Time-of-Flight distance sensors provide
+            information about obstacles surrounding the drone.
+        </p>
+
+        <p>
+            The obstacle detection system communicates distance
+            information to the flight controller or companion
+            computer. The navigation system can then modify the
+            planned movement when an obstacle is detected.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/obstacle_avoiding_drone/line1.png"
+             alt="obstacle_avoiding_drone Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/obstacle_avoiding_drone/line2.png"
+             alt="obstacle_avoiding_drone Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/obstacle_avoiding_drone/line3.png"
+             alt="obstacle_avoiding_drone Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/obstacle_avoiding_drone/line4.png"
+             alt="obstacle_avoiding_drone Screenshot 4">
+    </div>
+
+</div>
+
+    </section>
+
+    <!-- FEATURES -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Obstacle Detection</h3>
+                <p>
+                    Detect nearby objects using LiDAR
+                    or distance measurement sensors.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Autonomous Navigation</h3>
+                <p>
+                    Navigate through a predefined flight
+                    path using an autonomous navigation system.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Collision Avoidance</h3>
+                <p>
+                    Identify obstacles and adjust the
+                    planned flight path to avoid collisions.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Flight Stabilization</h3>
+                <p>
+                    Maintain stable flight using a dedicated
+                    flight controller.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Distance Monitoring</h3>
+                <p>
+                    Measure the distance between the drone
+                    and surrounding obstacles.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Emergency Safety</h3>
+                <p>
+                    Support a configured hold, braking
+                    or landing response when a safety
+                    condition is detected.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Quadcopter drone frame</li>
+            <li>Pixhawk flight controller</li>
+            <li>4 Brushless DC motors</li>
+            <li>4 Electronic Speed Controllers (ESCs)</li>
+            <li>LiDAR or Time-of-Flight distance sensors</li>
+            <li>GPS module (for supported outdoor navigation)</li>
+            <li>Propellers suitable for the motors</li>
+            <li>LiPo battery and power distribution system</li>
+            <li>RC transmitter and receiver</li>
+            <li>Telemetry radio module</li>
+            <li>Power module</li>
+            <li>Suitable mounting hardware and wiring</li>
+        </ul>
+
+        <div class="project-note">
+            This project uses a dedicated drone flight controller,
+            not a basic Arduino UNO motor-control setup.
+            Select obstacle sensors compatible with the flight
+            controller firmware and navigation software.
+        </div>
+
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Libraries</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Mission Planner or QGroundControl</li>
+            <li>ArduPilot or compatible flight controller firmware</li>
+            <li>Python (for optional companion computer development)</li>
+            <li>MAVLink communication protocol</li>
+            <li>LiDAR sensor driver and configuration tools</li>
+            <li>Appropriate obstacle avoidance navigation software</li>
+        </ul>
+
+        <p>
+            The software system is organized into separate
+            modules for flight configuration, sensor data
+            processing, obstacle detection and navigation.
+        </p>
+
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+
+            <li>
+                Assemble the quadcopter frame and mount
+                the four brushless motors.
+            </li>
+
+            <li>
+                Connect the ESCs, power module and motors
+                to the compatible flight controller.
+            </li>
+
+            <li>
+                Install the LiDAR or distance sensors
+                in suitable positions on the drone.
+            </li>
+
+            <li>
+                Configure the flight controller using
+                the supported ground control software.
+            </li>
+
+            <li>
+                Calibrate the flight controller, compass,
+                accelerometer and other required sensors.
+            </li>
+
+            <li>
+                Configure the obstacle sensors and verify
+                that distance measurements are being received.
+            </li>
+
+            <li>
+                The obstacle detection system continuously
+                monitors the surrounding environment.
+            </li>
+
+            <li>
+                When an obstacle is detected, the navigation
+                system evaluates the available safe movement
+                directions.
+            </li>
+
+            <li>
+                The flight controller receives an appropriate
+                navigation command and adjusts the drone's
+                movement when permitted by its configured
+                flight mode.
+            </li>
+
+            <li>
+                The drone continues its mission only when
+                the navigation system determines that the
+                next movement is safe.
+            </li>
+
+        </ol>
+
+    </section>
+
+    <!-- WIRING -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>Flight Controller Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Connection</th>
+                        <th>Flight Controller Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>ESC 1</td>
+                        <td>Signal</td>
+                        <td>MOTOR 1 output</td>
+                    </tr>
+
+                    <tr>
+                        <td>ESC 2</td>
+                        <td>Signal</td>
+                        <td>MOTOR 2 output</td>
+                    </tr>
+
+                    <tr>
+                        <td>ESC 3</td>
+                        <td>Signal</td>
+                        <td>MOTOR 3 output</td>
+                    </tr>
+
+                    <tr>
+                        <td>ESC 4</td>
+                        <td>Signal</td>
+                        <td>MOTOR 4 output</td>
+                    </tr>
+
+                    <tr>
+                        <td>LiDAR Sensor</td>
+                        <td>UART / CAN</td>
+                        <td>Compatible telemetry / CAN port</td>
+                    </tr>
+
+                    <tr>
+                        <td>GPS Module</td>
+                        <td>GPS / Compass</td>
+                        <td>GPS port</td>
+                    </tr>
+
+                    <tr>
+                        <td>RC Receiver</td>
+                        <td>SBUS / CRSF</td>
+                        <td>Compatible RC input</td>
+                    </tr>
+
+                    <tr>
+                        <td>Telemetry Module</td>
+                        <td>UART</td>
+                        <td>Compatible TELEM port</td>
+                    </tr>
+
+                    <tr>
+                        <td>Power Module</td>
+                        <td>Power / Voltage sensing</td>
+                        <td>Power input port</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <div class="project-note">
+            These are functional connection categories, not a
+            universal pin-by-pin wiring diagram. Exact connectors,
+            voltage levels, serial settings, motor ordering and
+            sensor compatibility depend on the Pixhawk model,
+            firmware and sensor model. Never connect a sensor
+            directly to a port without verifying its electrical
+            requirements and pinout.
+        </div>
+
+    </section>
+
+    <!-- OBSTACLE DETECTION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">OBSTACLE DETECTION</p>
+            <h2>Example Obstacle Detection Responses</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+
+            <table class="project-table">
+
+                <thead>
+                    <tr>
+                        <th>Detection Condition</th>
+                        <th>Example System Response</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Clear flight path</td>
+                        <td>Continue the planned route</td>
+                    </tr>
+
+                    <tr>
+                        <td>Obstacle detected ahead</td>
+                        <td>Evaluate a safe alternative path</td>
+                    </tr>
+
+                    <tr>
+                        <td>Obstacle detected nearby</td>
+                        <td>Slow down or hold position</td>
+                    </tr>
+
+                    <tr>
+                        <td>Multiple obstacles detected</td>
+                        <td>Recalculate the navigation path</td>
+                    </tr>
+
+                    <tr>
+                        <td>Sensor data unavailable</td>
+                        <td>Trigger the configured failsafe response</td>
+                    </tr>
+
+                    <tr>
+                        <td>Unsafe navigation condition</td>
+                        <td>Hold or land according to the safety configuration</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p>
+            Actual responses depend on the flight controller,
+            obstacle avoidance implementation and configured
+            safety parameters. Obstacle detection alone does
+            not guarantee collision-free flight.
+        </p>
+
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>Drone Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>drone_config.yaml</h3>
+                <p>
+                    Flight configuration and sensor settings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>sensor_manager.py</h3>
+                <p>
+                    Reads and processes obstacle sensor data.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>obstacle_detection.py</h3>
+                <p>
+                    Detects nearby obstacles using distance measurements.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>navigation.py</h3>
+                <p>
+                    Evaluates safe navigation paths.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>flight_controller.py</h3>
+                <p>
+                    Handles flight controller communication through MAVLink.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>main.py</h3>
+                <p>
+                    Main program coordinating the obstacle detection system.
+                </p>
+            </article>
+
+        </div>
+
+    </section>
+
+    <!-- SOURCE CODE -->
+
+    <section class="project-content-section" id="source-code">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the original Obstacle-Avoiding Drone project files.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/main.py"
+               download>
+                <span>📄</span>
+                <h3>Main Program</h3>
+                <p>main.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/drone_config.yaml"
+               download>
+                <span>📄</span>
+                <h3>Drone Configuration</h3>
+                <p>drone_config.yaml</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/sensor_manager.py"
+               download>
+                <span>📄</span>
+                <h3>Sensor Manager</h3>
+                <p>sensor_manager.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/obstacle_detection.py"
+               download>
+                <span>📄</span>
+                <h3>Obstacle Detection</h3>
+                <p>obstacle_detection.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/navigation.py"
+               download>
+                <span>📄</span>
+                <h3>Navigation Module</h3>
+                <p>navigation.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/obstacle_avoiding_drone/flight_controller.py"
+               download>
+                <span>📄</span>
+                <h3>Flight Controller</h3>
+                <p>flight_controller.py</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+        </div>
+
+        <div class="project-note">
+            The download links are intended for the corresponding
+            project source files. Add the actual files to this
+            folder before publishing the project page.
+            The listed Python modules are a proposed software
+            architecture, not a ready-to-fly flight-control system.
+        </div>
+
+    </section>
+
+    <!-- DEMONSTRATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Watch the Drone Working</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>Obstacle-Avoiding Drone Demonstration</p>
+            <span>
+                Add your actual drone photograph or autonomous
+                obstacle avoidance demonstration video here.
+            </span>
+        </div>
+
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+
+    <section class="project-content-section">
+
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+
+            <li>
+                Verify the flight controller, ESCs, motors
+                and battery compatibility before assembly.
+            </li>
+
+            <li>
+                Use obstacle sensors supported by your
+                flight controller firmware.
+            </li>
+
+            <li>
+                Verify sensor orientation, detection range
+                and communication settings.
+            </li>
+
+            <li>
+                Complete all required flight controller
+                calibrations before testing.
+            </li>
+
+            <li>
+                Test navigation and obstacle detection
+                in a simulator before attempting actual flight.
+            </li>
+
+            <li>
+                Perform initial testing with propellers removed
+                and verify motor outputs safely.
+            </li>
+
+            <li>
+                Conduct flight tests only in a legally permitted,
+                controlled and clear test area with appropriate
+                supervision and manual override.
+            </li>
+
+            <li>
+                Never rely on obstacle sensors as the only
+                protection against collisions.
+            </li>
+
+            <li>
+                Follow applicable drone registration,
+                operating and safety requirements.
+            </li>
+
+            <li>
+                Disconnect the battery before changing
+                electrical connections.
+            </li>
+
+        </ul>
+
+    </section>
+
+    <!-- BACK BUTTON -->
+
+    <section class="project-content-section">
+
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
