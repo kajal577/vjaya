@@ -1,0 +1,33 @@
+app:
+  log_level: INFO
+  loop_period_s: 0.10
+
+# Hardware mode: connect TFmini-S UART to Raspberry Pi UART.
+# Do not connect the Pi GPIO pins to a 5V UART signal.
+lidar:
+  port: /dev/serial0
+  baudrate: 115200
+  timeout_s: 0.15
+  min_strength: 20
+  max_distance_m: 12.0
+  stale_after_s: 0.5
+
+# Safe starting point for SITL UDP. Hardware telemetry may use a USB
+# MAVLink adapter such as /dev/ttyACM0:57600 after confirming setup.
+flight_controller:
+  connection: udpin:127.0.0.1:14550
+  heartbeat_timeout_s: 3.0
+
+obstacle_detection:
+  stop_distance_m: 1.5
+  caution_distance_m: 3.0
+  minimum_quality: 20
+  stale_after_s: 0.5
+
+navigation:
+  allow_advisory_only: true
+
+simulation:
+  distances_m: [5.0, 4.2, 3.4, 2.7, 2.0, 1.3, 0.9, 1.8, 3.5, 5.0]
+  quality: 100
+  step_period_s: 0.35
