@@ -1,0 +1,616 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="VJaYa Robotics Exoskeleton Monitoring System using ESP32 DevKit V1 and Dynamixel AX-12A smart servo with TTL half-duplex communication.">
+
+    <title>Robotic Exoskeleton Monitoring System | VJaYa Robotics</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/project-detail.css">
+</head>
+
+<body>
+
+<header class="site-header">
+    <a class="brand" href="index.html">
+        V<span>J</span>AYA<span class="brand-dot">.</span>
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#learn">Learn</a>
+        <a href="index.html#store">Store</a>
+    </nav>
+</header>
+
+<main class="project-detail-page">
+
+    <!-- PROJECT HERO -->
+    <section class="project-detail-hero">
+        <p class="eyebrow">VJAYA ROBOTICS PROJECT</p>
+        <span class="project-tag">ESP32 ROBOTICS PROJECT</span>
+
+        <h1>Robotic Exoskeleton Monitoring System</h1>
+
+        <p>
+            Build a bench-top robotic exoskeleton monitoring prototype
+            using an ESP32 DevKit V1 and a Dynamixel AX-12A smart servo.
+            The system reads servo position, input voltage, temperature
+            and communication status through a TTL half-duplex adapter.
+        </p>
+
+        <a href="#project-overview" class="button primary">
+            Explore Project
+        </a>
+    </section>
+
+    <!-- PROJECT OVERVIEW -->
+    <section class="project-content-section" id="project-overview">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT OVERVIEW</p>
+            <h2>About This Project</h2>
+        </div>
+
+        <p>
+            The VJaYa Robotic Exoskeleton Monitoring System is an
+            electronics and firmware prototype for monitoring a
+            Dynamixel AX-12A actuator on a stationary test bench.
+        </p>
+
+        <p>
+            An ESP32 DevKit V1 communicates with the AX-12A using
+            Dynamixel Protocol 1.0 over a TTL half-duplex serial adapter.
+            The adapter automatically changes the bus direction, so the
+            firmware does not use a separate direction-control GPIO.
+        </p>
+
+        <p>
+            The firmware periodically requests present-position,
+            present-voltage and present-temperature values. It also
+            reports communication failures and the hardware error bits
+            returned in Dynamixel status packets.
+        </p>
+
+        <p>
+            An ESP32 input monitors the state of an external emergency-stop
+            switch for status reporting only. This input does not remove
+            actuator power and is not a safety-rated emergency-stop system.
+        </p>
+
+        <div class="project-gallery">
+
+    <div class="project-gallery-item">
+        <img src="images/products/exoskeleton-monitor/line1.png"
+             alt="Robotic Exoskeleton Monitoring System Screenshot 1">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/exoskeleton-monitor/line2.png"
+             alt="Robotic Exoskeleton Monitoring System Screenshot 2">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/exoskeleton-monitor/line3.png"
+             alt="Robotic Exoskeleton Monitoring System Screenshot 3">
+    </div>
+
+    <div class="project-gallery-item">
+        <img src="images/products/exoskeleton-monitor/line4.png"
+             alt="Robotic Exoskeleton Monitoring System Screenshot 4">
+    </div>
+
+</div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">WHAT IT CAN DO</p>
+            <h2>Project Features</h2>
+        </div>
+
+        <div class="project-info-grid">
+
+            <article class="project-info-card">
+                <h3>Dynamixel Communication</h3>
+                <p>
+                    Communicate with the AX-12A smart servo using
+                    Dynamixel Protocol 1.0.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Present Position Monitoring</h3>
+                <p>
+                    Read the actuator's present-position register
+                    and display the raw position value.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Voltage Monitoring</h3>
+                <p>
+                    Read the servo's present-voltage register and
+                    display the measured value in volts.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Temperature Monitoring</h3>
+                <p>
+                    Read and display the temperature value reported
+                    by the AX-12A.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Communication Diagnostics</h3>
+                <p>
+                    Detect failed or timed-out communication requests
+                    and report unsuccessful register readings.
+                </p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>E-Stop Input Status</h3>
+                <p>
+                    Display the digital state of the configured
+                    emergency-stop monitoring input.
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- HARDWARE REQUIREMENTS -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE REQUIREMENTS</p>
+            <h2>Components Required</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>ESP32 DevKit V1 (ESP32-WROOM-32)</li>
+            <li>Dynamixel AX-12A smart servo</li>
+            <li>Automatic-direction TTL half-duplex adapter compatible with AX-12A</li>
+            <li>Suitable regulated external Dynamixel servo power supply</li>
+            <li>Emergency-stop switch for input-state monitoring</li>
+            <li>Jumper wires and suitable connectors</li>
+            <li>USB cable for ESP32 programming and Serial Monitor</li>
+            <li>Stable bench fixture for the actuator</li>
+        </ul>
+
+        <div class="project-note">
+            Do not power the AX-12A from the ESP32 3.3V or 5V pin.
+            Use a suitable external servo supply. Connect the ESP32,
+            adapter and servo-supply grounds together. Confirm the
+            adapter's UART voltage compatibility and connector pinout
+            before wiring.
+        </div>
+    </section>
+
+    <!-- SOFTWARE REQUIREMENTS -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">SOFTWARE REQUIREMENTS</p>
+            <h2>Software and Configuration</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>Arduino IDE</li>
+            <li>ESP32 board support package</li>
+            <li>ESP32 Dev Module / compatible ESP32 DevKit V1 board selection</li>
+            <li>HardwareSerial support provided by the ESP32 Arduino core</li>
+            <li>Serial Monitor configured to 115200 baud</li>
+        </ul>
+
+        <p>
+            The firmware is organized into separate files for the main
+            sketch, configuration settings and Dynamixel communication
+            module. No external Arduino library is required by the
+            supplied source files.
+        </p>
+    </section>
+
+    <!-- WORKING PRINCIPLE -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Step-by-Step Operation</h2>
+        </div>
+
+        <ol class="project-list">
+            <li>
+                Connect the ESP32 DevKit V1 to the TTL half-duplex adapter
+                using the configured UART2 pins.
+            </li>
+            <li>
+                Connect the adapter's Dynamixel bus to the AX-12A DATA
+                connection and provide the servo with a suitable external
+                power supply.
+            </li>
+            <li>
+                Connect the grounds of the ESP32, adapter and servo supply.
+            </li>
+            <li>
+                Upload the monitoring firmware to the ESP32.
+            </li>
+            <li>
+                The ESP32 starts UART2 and attempts to communicate with
+                the configured Dynamixel ID.
+            </li>
+            <li>
+                At each monitoring interval, the ESP32 checks servo
+                communication and requests the configured monitoring
+                registers.
+            </li>
+            <li>
+                The firmware reports present position, voltage,
+                temperature, hardware error bits and E-stop input state
+                through the Serial Monitor.
+            </li>
+            <li>
+                If communication or an individual register read fails,
+                the corresponding diagnostic status is displayed.
+            </li>
+        </ol>
+    </section>
+
+    <!-- WIRING -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">HARDWARE CONNECTIONS</p>
+            <h2>ESP32 DevKit V1 Pin Connections</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+            <table class="project-table">
+                <thead>
+                    <tr>
+                        <th>Component</th>
+                        <th>Component Pin</th>
+                        <th>ESP32 / Supply Connection</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>TTL Adapter</td>
+                        <td>UART RX</td>
+                        <td>GPIO 17 (ESP32 TX2)</td>
+                    </tr>
+                    <tr>
+                        <td>TTL Adapter</td>
+                        <td>UART TX</td>
+                        <td>GPIO 16 (ESP32 RX2)</td>
+                    </tr>
+                    <tr>
+                        <td>TTL Adapter</td>
+                        <td>GND</td>
+                        <td>ESP32 GND / Common GND</td>
+                    </tr>
+                    <tr>
+                        <td>TTL Adapter</td>
+                        <td>Dynamixel DATA</td>
+                        <td>AX-12A DATA</td>
+                    </tr>
+                    <tr>
+                        <td>AX-12A</td>
+                        <td>Servo power</td>
+                        <td>Suitable external regulated supply</td>
+                    </tr>
+                    <tr>
+                        <td>AX-12A</td>
+                        <td>GND</td>
+                        <td>Common GND</td>
+                    </tr>
+                    <tr>
+                        <td>E-Stop Switch</td>
+                        <td>One terminal</td>
+                        <td>GPIO 27</td>
+                    </tr>
+                    <tr>
+                        <td>E-Stop Switch</td>
+                        <td>Other terminal</td>
+                        <td>GND (for the configured INPUT_PULLUP example)</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="project-note">
+            The UART RX/TX labels above refer to the adapter's host-side
+            UART pins. This assumes the adapter has separate UART RX and
+            TX pins and automatically controls direction on the
+            single-wire Dynamixel bus. Verify the actual adapter pinout
+            and logic voltage before connecting it. GPIO 27 reports
+            switch state only; it does not disconnect actuator power.
+        </div>
+    </section>
+
+    <!-- DYNAMIXEL SETTINGS -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">DYNAMIXEL CONFIGURATION</p>
+            <h2>Servo Communication Settings</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+            <table class="project-table">
+                <thead>
+                    <tr>
+                        <th>Setting</th>
+                        <th>Configured Value</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Servo model</td>
+                        <td>Dynamixel AX-12A</td>
+                    </tr>
+                    <tr>
+                        <td>Protocol</td>
+                        <td>Dynamixel Protocol 1.0</td>
+                    </tr>
+                    <tr>
+                        <td>Servo ID</td>
+                        <td>1 (verify your servo's configured ID)</td>
+                    </tr>
+                    <tr>
+                        <td>Baud rate</td>
+                        <td>1,000,000 bps (verify your servo setting)</td>
+                    </tr>
+                    <tr>
+                        <td>ESP32 UART</td>
+                        <td>UART2</td>
+                    </tr>
+                    <tr>
+                        <td>ESP32 TX / RX</td>
+                        <td>GPIO 17 / GPIO 16</td>
+                    </tr>
+                    <tr>
+                        <td>Monitoring interval</td>
+                        <td>1,000 ms</td>
+                    </tr>
+                    <tr>
+                        <td>Serial Monitor</td>
+                        <td>115200 baud</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- MONITORED VALUES -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">MONITORING REGISTERS</p>
+            <h2>AX-12A Data Readout</h2>
+        </div>
+
+        <div class="project-table-wrapper">
+            <table class="project-table">
+                <thead>
+                    <tr>
+                        <th>Data</th>
+                        <th>AX-12A Register Address</th>
+                        <th>Display</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Present Position</td>
+                        <td>36</td>
+                        <td>Raw position value</td>
+                    </tr>
+                    <tr>
+                        <td>Present Voltage</td>
+                        <td>42</td>
+                        <td>Register value × 0.1 V</td>
+                    </tr>
+                    <tr>
+                        <td>Present Temperature</td>
+                        <td>43</td>
+                        <td>Degrees Celsius</td>
+                    </tr>
+                    <tr>
+                        <td>Status Packet Error</td>
+                        <td>Status packet error byte</td>
+                        <td>Hexadecimal error bits</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>
+            The position value is the raw AX-12A register reading; it is
+            not converted into an exoskeleton joint angle or a human
+            anatomical measurement.
+        </p>
+    </section>
+
+    <!-- PROJECT FILE STRUCTURE -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAM STRUCTURE</p>
+            <h2>ESP32 Project Files</h2>
+        </div>
+
+        <div class="project-info-grid">
+            <article class="project-info-card">
+                <h3>VJaYa_Exoskeleton_Monitor.ino</h3>
+                <p>Main ESP32 sketch, monitoring cycle and Serial Monitor output.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>Config.h</h3>
+                <p>UART pins, servo ID, baud rate, E-stop input and diagnostic thresholds.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>DynamixelAX12.h</h3>
+                <p>Dynamixel AX-12A communication class and monitoring data structure.</p>
+            </article>
+
+            <article class="project-info-card">
+                <h3>DynamixelAX12.cpp</h3>
+                <p>Protocol 1.0 packet handling and AX-12A register-read functions.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- SOURCE CODE -->
+    <section class="project-content-section" id="source-code">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROGRAMMING</p>
+            <h2>Complete Source Code</h2>
+            <p>
+                Download the separate Arduino source files for the
+                ESP32 AX-12A monitoring prototype.
+            </p>
+        </div>
+
+        <div class="project-source-grid">
+            <a class="project-source-card"
+               href="source/exoskeleton-monitor/VJaYa_Exoskeleton_Monitor.ino"
+               download>
+                <span>📄</span>
+                <h3>Main ESP32 Sketch</h3>
+                <p>VJaYa_Exoskeleton_Monitor.ino</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/exoskeleton-monitor/Config.h"
+               download>
+                <span>📄</span>
+                <h3>Configuration</h3>
+                <p>Config.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/exoskeleton-monitor/DynamixelAX12.h"
+               download>
+                <span>📄</span>
+                <h3>Dynamixel Header</h3>
+                <p>DynamixelAX12.h</p>
+                <strong>Download Code ↓</strong>
+            </a>
+
+            <a class="project-source-card"
+               href="source/exoskeleton-monitor/DynamixelAX12.cpp"
+               download>
+                <span>📄</span>
+                <h3>Dynamixel Module</h3>
+                <p>DynamixelAX12.cpp</p>
+                <strong>Download Code ↓</strong>
+            </a>
+        </div>
+
+        <div class="project-note">
+            Upload the four corresponding source files to
+            source/exoskeleton_monitor/ in your website repository.
+            Keep the filenames and capitalization identical to the
+            download links above.
+        </div>
+    </section>
+
+    <!-- DEMONSTRATION -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">PROJECT DEMONSTRATION</p>
+            <h2>Bench Monitoring Demonstration</h2>
+        </div>
+
+        <div class="project-image-placeholder">
+            <p>ESP32 + Dynamixel AX-12A Monitoring</p>
+            <span>
+                Add an actual photograph of your bench setup or a
+                Serial Monitor screenshot after hardware testing.
+            </span>
+        </div>
+    </section>
+
+    <!-- IMPORTANT INFORMATION -->
+    <section class="project-content-section">
+        <div class="project-section-heading">
+            <p class="eyebrow">IMPORTANT INFORMATION</p>
+            <h2>Setup and Safety Notes</h2>
+        </div>
+
+        <ul class="project-list">
+            <li>
+                Verify the AX-12A ID and baud rate before running the
+                monitoring firmware.
+            </li>
+            <li>
+                Verify the automatic-direction adapter's exact model,
+                UART pinout, logic voltage and AX-12A bus compatibility.
+            </li>
+            <li>
+                Use an appropriate external regulated power supply for
+                the AX-12A; do not power it from the ESP32 board.
+            </li>
+            <li>
+                Connect the ESP32, adapter and servo supply grounds
+                together as required by the interface.
+            </li>
+            <li>
+                Test the setup on a stable bench fixture with the
+                mechanism unloaded and clear of people.
+            </li>
+            <li>
+                This firmware is intended for monitoring only and does
+                not command servo movement.
+            </li>
+            <li>
+                The GPIO emergency-stop input is only a status input.
+                Use an independent, appropriately engineered hardware
+                power-disconnect system for actuator power.
+            </li>
+            <li>
+                Do not wear or attach an unvalidated powered prototype
+                to a person. This page does not establish medical-device
+                suitability or clinical safety.
+            </li>
+            <li>
+                Confirm firmware behavior and communication reliability
+                on the actual hardware before relying on diagnostic data.
+            </li>
+        </ul>
+
+        <div class="project-note">
+            The example firmware and pin configuration are a development
+            starting point, not a validated exoskeleton controller or
+            safety system. The adapter's exact electrical design must
+            be confirmed before connecting it.
+        </div>
+    </section>
+
+    <!-- BACK BUTTON -->
+    <section class="project-content-section">
+        <a href="projects.html" class="button secondary">
+            ← Back to Robotics Projects
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <span>© <span id="year"></span> VJaYa Robotics</span>
+    <span>Learn · Build · Create</span>
+</footer>
+
+<script>
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+</script>
+
+</body>
+</html>
