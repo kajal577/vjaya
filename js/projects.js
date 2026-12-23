@@ -336,6 +336,13 @@ const roboticsProjects = [
         description: "A Raspberry Pi-based obstacle avoiding drone with autonomous navigation capabilities.",
         page: "obstacle_avoiding_drone.html"
     },
+    {
+        id: "exoskeleton-monitor",
+        name: "EXOSKELETON MONITOR",
+        platform: "ESP32",
+        description: "An ESP32-based monitoring system for exoskeleton joints with real-time data acquisition.",
+        page: "exoskeleton-monitor.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
