@@ -350,6 +350,13 @@ const roboticsProjects = [
         description: "An ESP32-based monitoring system for lower limb exoskeleton joints with real-time data acquisition.",
         page: "lower-limb-exoskeleton.html"
     },
+    {
+        id: "full-body-exoskeleton",
+        name: "FULL BODY EXOSKELETON",
+        platform: "ESP32",
+        description: "An ESP32-based monitoring system for full-body exoskeleton joints with real-time data acquisition.",
+        page: "full-body-exoskeleton.html"
+    },
 ];
 
 const pageParams = new URLSearchParams(window.location.search);
